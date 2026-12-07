@@ -1,28 +1,46 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T20:41:20.634597Z",
+  "updatedAt": "2026-12-07T08:31:10.015054Z",
   "sources": {
     "note": {
       "status": "ok",
       "count": 25,
-      "lastSuccess": "2026-12-06T20:41:20.634597Z",
+      "lastSuccess": "2026-12-07T08:31:10.015054Z",
       "url": "https://note.com/g_kujo_ir/rss"
     },
     "agora": {
       "status": "ok",
-      "count": 149,
-      "lastSuccess": "2026-12-06T20:41:20.634597Z",
+      "count": 150,
+      "lastSuccess": "2026-12-07T08:31:10.015054Z",
       "url": "https://agora-web.jp/archives/author/george_kujo/",
       "pages": 5
     },
     "yahoo": {
       "status": "ok",
-      "count": 24,
-      "lastSuccess": "2026-12-06T20:41:20.634597Z",
+      "count": 25,
+      "lastSuccess": "2026-12-07T08:31:10.015054Z",
       "url": "https://news.yahoo.co.jp/search?p=%E4%B9%9D%E6%9D%A1%E4%B8%88%E4%BA%8C&ei=utf-8"
     }
   },
   "articles": [
+    {
+      "url": "https://note.com/g_kujo_ir/n/n684a27252e88",
+      "title": "知られざる論文の世界 第12回『エリア88』マッコイじいさんの異次元の調達力を論文で検証する",
+      "source": "note",
+      "published": "2026-12-06T22:00:00Z"
+    },
+    {
+      "url": "https://news.yahoo.co.jp/articles/56bfbd326b3e5be670140cee49e6db8cf9555243",
+      "title": "スマホを持って通勤するだけで自宅も勤務先も分かる？ 位置情報売買の知られざる恐怖（九条丈二 社会制度・政策研究者）（シェアーズカフェ・オンライン）",
+      "source": "yahoo",
+      "published": "2026-12-06T21:31:05Z"
+    },
+    {
+      "url": "https://agora-web.jp/archives/261206113110.html",
+      "title": "カブアンドの株は「タダ」なのか",
+      "source": "agora",
+      "published": "2026-12-06T15:00:00Z"
+    },
     {
       "url": "https://note.com/g_kujo_ir/n/nf42c803e1223",
       "title": "コロナを映画・漫画・ゲーム・小説から読み直す 第10回 『アイアムアヒーロー』前編――感染者(ZQN)はいつ「人間」ではなくなるのか",
