@@ -1,31 +1,37 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T15:21:14.561713Z",
+  "updatedAt": "2026-12-12T09:43:52.026525Z",
   "sources": {
     "note": {
       "status": "ok",
       "count": 25,
-      "lastSuccess": "2026-12-11T15:21:14.561713Z",
+      "lastSuccess": "2026-12-12T09:43:52.026525Z",
       "url": "https://note.com/g_kujo_ir/rss"
     },
     "agora": {
       "status": "ok",
       "count": 152,
-      "lastSuccess": "2026-12-11T15:21:14.561713Z",
+      "lastSuccess": "2026-12-12T09:43:52.026525Z",
       "url": "https://agora-web.jp/archives/author/george_kujo/",
       "pages": 5
     },
     "yahoo": {
       "status": "ok",
       "count": 26,
-      "lastSuccess": "2026-12-11T15:21:14.561713Z",
+      "lastSuccess": "2026-12-12T09:43:52.026525Z",
       "url": "https://news.yahoo.co.jp/search?p=%E4%B9%9D%E6%9D%A1%E4%B8%88%E4%BA%8C&ei=utf-8"
     }
   },
   "articles": [
     {
+      "url": "https://note.com/g_kujo_ir/n/n7b2ac258564e",
+      "title": "100μgは本当に必要だったのか――コロナワクチンの用量・接種間隔と心筋炎リスク",
+      "source": "note",
+      "published": "2026-12-11T22:00:00Z"
+    },
+    {
       "url": "https://note.com/g_kujo_ir/n/nc502795e952c",
-      "title": "コロナを映画・漫画・ゲーム・小説から読み直す 第12回 『銀河鉄道999』とコロナ――長く生きることは、本当に「生きる」ことなのか",
+      "title": "コロナを映画・漫画・ゲーム・小説から読み直す 第13回 『銀河鉄道999』とコロナ――長く生きることは、本当に「生きる」ことなのか",
       "source": "note",
       "published": "2026-12-10T22:00:00Z"
     },
