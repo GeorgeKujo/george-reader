@@ -1,28 +1,40 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T14:26:39.133355Z",
+  "updatedAt": "2026-12-15T14:07:36.041209Z",
   "sources": {
     "note": {
       "status": "ok",
       "count": 25,
-      "lastSuccess": "2026-12-14T14:26:39.133355Z",
+      "lastSuccess": "2026-12-15T14:07:36.041209Z",
       "url": "https://note.com/g_kujo_ir/rss"
     },
     "agora": {
       "status": "ok",
-      "count": 153,
-      "lastSuccess": "2026-12-14T14:26:39.133355Z",
+      "count": 154,
+      "lastSuccess": "2026-12-15T14:07:36.041209Z",
       "url": "https://agora-web.jp/archives/author/george_kujo/",
       "pages": 5
     },
     "yahoo": {
       "status": "ok",
       "count": 26,
-      "lastSuccess": "2026-12-14T14:26:39.133355Z",
+      "lastSuccess": "2026-12-15T14:07:36.041209Z",
       "url": "https://news.yahoo.co.jp/search?p=%E4%B9%9D%E6%9D%A1%E4%B8%88%E4%BA%8C&ei=utf-8"
     }
   },
   "articles": [
+    {
+      "url": "https://note.com/g_kujo_ir/n/n77002ae21b58",
+      "title": "「2週間後の日本はニューヨークになる」――専門家の予言はなぜ信じられたのか",
+      "source": "note",
+      "published": "2026-12-14T22:00:00Z"
+    },
+    {
+      "url": "https://agora-web.jp/archives/261214072012.html",
+      "title": "カブアンドは上場したら何を売るのか",
+      "source": "agora",
+      "published": "2026-12-14T15:00:00Z"
+    },
     {
       "url": "https://note.com/g_kujo_ir/n/nfd25b660af80",
       "title": "コロナ対策禍の爪痕 第9回 日本が台湾に送った420万回分のワクチン――あの美談のその後",
