@@ -1,28 +1,34 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T14:07:36.041209Z",
+  "updatedAt": "2026-12-16T08:41:10.264398Z",
   "sources": {
     "note": {
       "status": "ok",
       "count": 25,
-      "lastSuccess": "2026-12-15T14:07:36.041209Z",
+      "lastSuccess": "2026-12-16T08:41:10.264398Z",
       "url": "https://note.com/g_kujo_ir/rss"
     },
     "agora": {
       "status": "ok",
       "count": 154,
-      "lastSuccess": "2026-12-15T14:07:36.041209Z",
+      "lastSuccess": "2026-12-16T08:41:10.264398Z",
       "url": "https://agora-web.jp/archives/author/george_kujo/",
       "pages": 5
     },
     "yahoo": {
       "status": "ok",
       "count": 26,
-      "lastSuccess": "2026-12-15T14:07:36.041209Z",
+      "lastSuccess": "2026-12-16T08:41:10.264398Z",
       "url": "https://news.yahoo.co.jp/search?p=%E4%B9%9D%E6%9D%A1%E4%B8%88%E4%BA%8C&ei=utf-8"
     }
   },
   "articles": [
+    {
+      "url": "https://note.com/g_kujo_ir/n/n3848855eef1e",
+      "title": "コロナ対策禍の爪痕 第10回 100兆円のコロナ対策費はどこへ行ったのか――円安、株高、不動産高という数年遅れの請求書",
+      "source": "note",
+      "published": "2026-12-15T22:00:00Z"
+    },
     {
       "url": "https://note.com/g_kujo_ir/n/n77002ae21b58",
       "title": "「2週間後の日本はニューヨークになる」――専門家の予言はなぜ信じられたのか",
