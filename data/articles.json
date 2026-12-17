@@ -1,28 +1,40 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T21:12:36.965523Z",
+  "updatedAt": "2026-12-17T06:04:36.842301Z",
   "sources": {
     "note": {
       "status": "ok",
       "count": 25,
-      "lastSuccess": "2026-12-16T21:12:36.965523Z",
+      "lastSuccess": "2026-12-17T06:04:36.842301Z",
       "url": "https://note.com/g_kujo_ir/rss"
     },
     "agora": {
       "status": "ok",
-      "count": 154,
-      "lastSuccess": "2026-12-16T21:12:36.965523Z",
+      "count": 155,
+      "lastSuccess": "2026-12-17T06:04:36.842301Z",
       "url": "https://agora-web.jp/archives/author/george_kujo/",
       "pages": 5
     },
     "yahoo": {
       "status": "ok",
       "count": 26,
-      "lastSuccess": "2026-12-16T21:12:36.965523Z",
+      "lastSuccess": "2026-12-17T06:04:36.842301Z",
       "url": "https://news.yahoo.co.jp/search?p=%E4%B9%9D%E6%9D%A1%E4%B8%88%E4%BA%8C&ei=utf-8"
     }
   },
   "articles": [
+    {
+      "url": "https://note.com/g_kujo_ir/n/ncfec5cd31167",
+      "title": "「コロナ脳」は本当に存在したのか 第10回 専門家はいつから「預言者」になったのか――感染対策が宗教になるとき",
+      "source": "note",
+      "published": "2026-12-16T22:00:00Z"
+    },
+    {
+      "url": "https://agora-web.jp/archives/261216091928.html",
+      "title": "マイナ保険証を拒否する自由、その費用は誰が払うのか",
+      "source": "agora",
+      "published": "2026-12-16T15:00:00Z"
+    },
     {
       "url": "https://note.com/g_kujo_ir/n/n3848855eef1e",
       "title": "コロナ対策禍の爪痕 第10回 100兆円のコロナ対策費はどこへ行ったのか――円安、株高、不動産高という数年遅れの請求書",
