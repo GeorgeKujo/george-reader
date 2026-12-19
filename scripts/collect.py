@@ -105,7 +105,8 @@ def parse_rss(body, source):
     if root.tag != 'rss' or root.find('channel') is None: raise ValueError('Not an RSS feed')
     rows = []
     for item in root.findall('./channel/item'):
-        media = item.find('{http://search.yahoo.com/mrss/}thumbnail') or item.find('{http://search.yahoo.com/mrss/}content')
+        media = item.find('{http://search.yahoo.com/mrss/}thumbnail')
+        if media is None: media = item.find('{http://search.yahoo.com/mrss/}content')
         image = media.get('url') if media is not None else None
         rows.append(article(item.findtext('link', ''), item.findtext('title', ''), source, item.findtext('pubDate', ''), image))
     return rows
