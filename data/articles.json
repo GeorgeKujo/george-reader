@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T12:28:07.314902Z",
+  "updatedAt": "2026-12-19T13:56:20.197553Z",
   "sources": {
     "note": {
       "status": "ok",
       "count": 25,
-      "lastSuccess": "2026-12-19T12:28:07.314902Z",
+      "lastSuccess": "2026-12-19T13:56:20.197553Z",
       "url": "https://note.com/g_kujo_ir/rss"
     },
     "agora": {
       "status": "ok",
       "count": 155,
-      "lastSuccess": "2026-12-19T12:28:07.314902Z",
+      "lastSuccess": "2026-12-19T13:56:20.197553Z",
       "url": "https://agora-web.jp/archives/author/george_kujo/",
       "pages": 5
     },
     "yahoo": {
       "status": "ok",
       "count": 26,
-      "lastSuccess": "2026-12-19T12:28:07.314902Z",
+      "lastSuccess": "2026-12-19T13:56:20.197553Z",
       "url": "https://news.yahoo.co.jp/search?p=%E4%B9%9D%E6%9D%A1%E4%B8%88%E4%BA%8C&ei=utf-8"
     }
   },
@@ -27,103 +27,120 @@
       "url": "https://note.com/g_kujo_ir/n/n8d6bdb5f25ab",
       "title": "コロナを映画・漫画・ゲーム・小説から読み直す 第15回『アイアムアヒーロー』後編――「みんなと一つになる」恐怖",
       "source": "note",
-      "published": "2026-12-18T22:00:00Z"
+      "published": "2026-12-18T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/351818602/rectangle_large_type_2_84847ff398c3108f6461d6893ef75689.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n466e964f1f7f",
       "title": "知られざる論文の世界 第13回 なぜ日本人は中国歴史物語が好きなのか――『三国志』から『キングダム』まで",
       "source": "note",
-      "published": "2026-12-17T22:00:00Z"
+      "published": "2026-12-17T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/350812874/rectangle_large_type_2_a113a3ba04411c539d03bb9139d844c6.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/ncfec5cd31167",
       "title": "「コロナ脳」は本当に存在したのか 第10回 専門家はいつから「預言者」になったのか――感染対策が宗教になるとき",
       "source": "note",
-      "published": "2026-12-16T22:00:00Z"
+      "published": "2026-12-16T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/350809487/rectangle_large_type_2_6e71c9eae87bfe425f098d4a4feb9a9e.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://agora-web.jp/archives/261216091928.html",
       "title": "マイナ保険証を拒否する自由、その費用は誰が払うのか",
       "source": "agora",
-      "published": "2026-12-16T15:00:00Z"
+      "published": "2026-12-16T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/12/f09918bbb713c20687980706faff3bed.jpg"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n3848855eef1e",
       "title": "コロナ対策禍の爪痕 第10回 100兆円のコロナ対策費はどこへ行ったのか――円安、株高、不動産高という数年遅れの請求書",
       "source": "note",
-      "published": "2026-12-15T22:00:00Z"
+      "published": "2026-12-15T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/350207537/rectangle_large_type_2_ac28d5e3bf8edd205acbd492f6d3b934.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n77002ae21b58",
       "title": "「2週間後の日本はニューヨークになる」――専門家の予言はなぜ信じられたのか",
       "source": "note",
-      "published": "2026-12-14T22:00:00Z"
+      "published": "2026-12-14T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/349855682/rectangle_large_type_2_bfb0497a660b6ce33b63033f50123fc4.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://agora-web.jp/archives/261214072012.html",
       "title": "カブアンドは上場したら何を売るのか",
       "source": "agora",
-      "published": "2026-12-14T15:00:00Z"
+      "published": "2026-12-14T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/12/b6f7c424f30067b6683010bb663cd88e.jpg"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/nfd25b660af80",
       "title": "コロナ対策禍の爪痕 第9回 日本が台湾に送った420万回分のワクチン――あの美談のその後",
       "source": "note",
-      "published": "2026-12-13T22:00:00Z"
+      "published": "2026-12-13T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/348370018/rectangle_large_type_2_3b4bc299b9b6f9bd5ca1688413282d52.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n5d826227dafb",
       "title": "コロナを映画・漫画・ゲーム・小説から読み直す第14回 『銀河英雄伝説』――あなたはどこにいるのですか？ あなたの家族はどこにいるのですか？",
       "source": "note",
-      "published": "2026-12-12T22:00:00Z"
+      "published": "2026-12-12T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/348363269/rectangle_large_type_2_cc65c189112012bee414f70fc0033bd5.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://agora-web.jp/archives/261212065158.html",
       "title": "「国民総株主」に渡された株の正体",
       "source": "agora",
-      "published": "2026-12-12T15:00:00Z"
+      "published": "2026-12-12T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/12/56adf6a46782b39b2093c276575b08e5.jpg"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n7b2ac258564e",
       "title": "100μgは本当に必要だったのか――コロナワクチンの用量・接種間隔と心筋炎リスク",
       "source": "note",
-      "published": "2026-12-11T22:00:00Z"
+      "published": "2026-12-11T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/348181943/rectangle_large_type_2_198678e7795bd214ef0076522a710169.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/nc502795e952c",
       "title": "コロナを映画・漫画・ゲーム・小説から読み直す 第13回 『銀河鉄道999』とコロナ――長く生きることは、本当に「生きる」ことなのか",
       "source": "note",
-      "published": "2026-12-10T22:00:00Z"
+      "published": "2026-12-10T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/347189051/rectangle_large_type_2_45ca7f32eacd8c77f509c0cdb36443e0.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://agora-web.jp/archives/261210065352.html",
       "title": "カブアンドの株価を真面目に計算してみた",
       "source": "agora",
-      "published": "2026-12-10T15:00:00Z"
+      "published": "2026-12-10T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/12/7058b5e9207cef5654dc4b34241c13b9.jpg"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n133f6dc443c1",
       "title": "厚労省の「詐欺的グラフ」――分母だけでなく分子まで違っていた",
       "source": "note",
-      "published": "2026-12-09T22:00:00Z"
+      "published": "2026-12-09T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/347170547/rectangle_large_type_2_eaab5d448ea6e881ca2350fe9dd48dca.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n7382a0cf9bfd",
       "title": "コロナを映画・漫画・ゲーム・小説から読み直す 第12回 『さよなら銀河鉄道999』とコロナ――あの戦いを忘れない",
       "source": "note",
-      "published": "2026-12-08T22:00:00Z"
+      "published": "2026-12-08T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/346763255/rectangle_large_type_2_71387b4e7eaf2514a4822f5edebd96d7.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://agora-web.jp/archives/261208122059.html",
       "title": "カブアンドで豊かになるのは誰なのか",
       "source": "agora",
-      "published": "2026-12-08T15:00:00Z"
+      "published": "2026-12-08T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/12/c7ed872f18adac1191620c012eba2afe.jpg"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n4351f7f5079e",
       "title": "コロナを映画・漫画・ゲーム・小説から読み直す 第11回 『アンタッチャブル』と西村経済破壊大臣――罪なき飲食店を包囲したコロナ行政",
       "source": "note",
-      "published": "2026-12-07T23:13:31Z"
+      "published": "2026-12-07T23:13:31Z",
+      "image": "https://assets.st-note.com/production/uploads/images/346374846/rectangle_large_type_2_83551d62896b9881ac6557907a89bdf5.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://news.yahoo.co.jp/articles/5e87246db1842c4b4fcc5545493b6d606894dfb8",
@@ -135,7 +152,8 @@
       "url": "https://note.com/g_kujo_ir/n/n684a27252e88",
       "title": "知られざる論文の世界 第12回『エリア88』マッコイじいさんの異次元の調達力を論文で検証する",
       "source": "note",
-      "published": "2026-12-06T22:00:00Z"
+      "published": "2026-12-06T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/345794856/rectangle_large_type_2_d2899aabeb633f27022177a9a9b526da.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://news.yahoo.co.jp/articles/56bfbd326b3e5be670140cee49e6db8cf9555243",
@@ -147,49 +165,57 @@
       "url": "https://agora-web.jp/archives/261206113110.html",
       "title": "カブアンドの株は「タダ」なのか",
       "source": "agora",
-      "published": "2026-12-06T15:00:00Z"
+      "published": "2026-12-06T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/12/ca58eede2a70da623753dffe67bba274.jpg"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/nf42c803e1223",
       "title": "コロナを映画・漫画・ゲーム・小説から読み直す 第10回 『アイアムアヒーロー』前編――感染者(ZQN)はいつ「人間」ではなくなるのか",
       "source": "note",
-      "published": "2026-12-05T22:00:00Z"
+      "published": "2026-12-05T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/345276263/rectangle_large_type_2_40c05e5eb37d562bfda026d360cd2086.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n58bf0d3f237c",
       "title": "「コロナ脳」は本当に存在したのか 第9回 コロナ禍でリベラルは腰抜けだったのか――「自粛と補償」の陰で見落とされたもの",
       "source": "note",
-      "published": "2026-12-04T22:00:00Z"
+      "published": "2026-12-04T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/344809323/rectangle_large_type_2_decc55f5c9834aae4742e9b635bc680b.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n2fa29312d226",
       "title": "コロナ対策禍の爪痕 第8回 45兆円で買った「時間」――コロナ融資は日本経済を救ったのか",
       "source": "note",
-      "published": "2026-12-03T22:00:00Z"
+      "published": "2026-12-03T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/344349013/rectangle_large_type_2_b60253070788d736e11dafa639dc56e1.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://agora-web.jp/archives/261203070216.html",
       "title": "政策を提言した専門家が政策を検証する：コロナ対策の「自己監査」",
       "source": "agora",
-      "published": "2026-12-03T15:00:00Z"
+      "published": "2026-12-03T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/12/f094be4b8d2b59521310fd54791bd212.jpg"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n1a3c2ea58199",
       "title": "コロナを映画・漫画・ゲーム・小説から読み直す 第9回 『翔んで埼玉 ～琵琶湖より愛をこめて～』――コロナ知事・東西決戦",
       "source": "note",
-      "published": "2026-12-02T22:00:00Z"
+      "published": "2026-12-02T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/342951537/rectangle_large_type_2_d6643cace6b0e4eabfde9a5c8234f57c.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://agora-web.jp/archives/261202102439.html",
       "title": "もし新型コロナが研究所から流出していたら：問われる日本のインテリジェンス",
       "source": "agora",
-      "published": "2026-12-02T15:00:00Z"
+      "published": "2026-12-02T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/12/3614277e7bfcb6228626efb7d981a9ce.jpg"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n1d3d93f61a3b",
       "title": "同じグラフでも、国が出せば「広報」、メーカーが出せば「誇大広告」――心筋炎834人グラフの非対称性",
       "source": "note",
-      "published": "2026-12-01T22:00:00Z"
+      "published": "2026-12-01T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/343407161/rectangle_large_type_2_c1eebe92df5fe25f56cdf554e68e74be.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://news.yahoo.co.jp/articles/8142afb082482b5afcb111b7f47c71817d6f7834",
@@ -201,67 +227,78 @@
       "url": "https://note.com/g_kujo_ir/n/n9d8939e6b0e4",
       "title": "コロナを映画・漫画・ゲーム・小説から読み直す 第8回 『翔んで埼玉』――映画はギャグ、現実は真顔だった",
       "source": "note",
-      "published": "2026-11-30T22:00:00Z"
+      "published": "2026-11-30T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/342835429/rectangle_large_type_2_0acde6ab1e7760e6b3f03459e6f6efb2.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://agora-web.jp/archives/261130073752.html",
       "title": "ファウチ氏らの関与に疑義：コロナ自然起源説の有力論文を米NIHが調査要求",
       "source": "agora",
-      "published": "2026-11-30T15:00:00Z"
+      "published": "2026-11-30T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/12/06e31c8cd41da01e902d45e899cdd1f8.jpg"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n93ab86dce339",
       "title": "知られざる論文の世界 第11回 JASRACは何のためにあるのか――音楽を守る仕組みは、音楽を広げているか",
       "source": "note",
-      "published": "2026-11-29T22:00:00Z"
+      "published": "2026-11-29T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/342490936/rectangle_large_type_2_6344ac50cf89cb61fb84bd11df9022fe.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/nd7f814e5d771",
       "title": "「コロナ脳」は本当に存在したのか 第8回 志村けんの死は、日本人のコロナ恐怖を変えたのか――一人の死が統計を超えるとき、心理学は何を語るのか",
       "source": "note",
-      "published": "2026-11-28T22:00:00Z"
+      "published": "2026-11-28T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/342052056/rectangle_large_type_2_d4c51c5fe14a9077450c18033c766756.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n3c600beac5de",
       "title": "PCRというエクスカリバー 【最終回】聖剣は暴走したのか、それとも使い手が暴走したのか",
       "source": "note",
-      "published": "2026-11-27T22:00:00Z"
+      "published": "2026-11-27T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/338165345/rectangle_large_type_2_5a82c6936d4369fd407155a9751fa59d.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://agora-web.jp/archives/261127100327.html",
       "title": "ワクチン価格は企業秘密、助成金は税金：厚労省は8,300円の根拠を説明せよ",
       "source": "agora",
-      "published": "2026-11-27T15:00:00Z"
+      "published": "2026-11-27T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/11/a4fb4396d37b28193a89082c20624c45.jpg"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/na814ee91301b",
       "title": "PCRというエクスカリバー 番外編 コロナ騒動に咲いた徒花――にしたんクリニックの成功とPCRバブル",
       "source": "note",
-      "published": "2026-11-26T22:00:00Z"
+      "published": "2026-11-26T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/340271073/rectangle_large_type_2_38ec5f7a205928480cef6340698a7b48.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://agora-web.jp/archives/261126065034.html",
       "title": "「外国人犯罪増加という嘘」は本当か？ 犯罪白書を検証する",
       "source": "agora",
-      "published": "2026-11-26T15:00:00Z"
+      "published": "2026-11-26T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/11/dd4b5c97b2016e49ad8779ee17f34b01.jpg"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/nb476c70208f9",
       "title": "PCRというエクスカリバー 第8回 聖剣は誰の手に渡ったのか――PCRを振るう権限と、止める責任",
       "source": "note",
-      "published": "2026-11-25T22:00:00Z"
+      "published": "2026-11-25T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/340278856/rectangle_large_type_2_fa77563e21e054a6bab1894d5eccd323.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n67f9937cf7f6",
       "title": "PCRというエクスカリバー 第7回 陰性証明という「禊」――国が不要と言っても求められた社会復帰の通行証",
       "source": "note",
-      "published": "2026-11-24T22:00:00Z"
+      "published": "2026-11-24T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/338164866/rectangle_large_type_2_dcce407dc1d1e0cbad3e4f43b0aac114.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://agora-web.jp/archives/261124112341.html",
       "title": "誰のための3,224万回分だったのか？ コロナワクチン大量供給と巨額補助金",
       "source": "agora",
-      "published": "2026-11-24T15:00:00Z"
+      "published": "2026-11-24T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/11/9d237139c90f486a976f44ddd78aa86a.jpg"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n6a76e12a41e8",
@@ -273,7 +310,8 @@
       "url": "https://agora-web.jp/archives/261123064505.html",
       "title": "内房線は復旧した、しかし次の災害は？ 「空席」を生かせない日本の交通政策",
       "source": "agora",
-      "published": "2026-11-23T15:00:00Z"
+      "published": "2026-11-23T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/11/8745d8c7ac0feb48b49c604c21658019.jpg"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n6b09b7305b7a",
@@ -285,7 +323,8 @@
       "url": "https://agora-web.jp/archives/261122121728.html",
       "title": "明治の「55億円損失」を裁判所は認めず：コスタイベ販売不振は原口氏のせいなのか",
       "source": "agora",
-      "published": "2026-11-22T15:00:00Z"
+      "published": "2026-11-22T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/11/16b0c28aa037b6cc3696a74d2d639c38.jpg"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n9b2683b1845a",
@@ -297,7 +336,8 @@
       "url": "https://agora-web.jp/archives/261121072723.html",
       "title": "「NISA貧乏」の本質：社会保障を信用できない現役世代の合理的選択",
       "source": "agora",
-      "published": "2026-11-21T15:00:00Z"
+      "published": "2026-11-21T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/11/d0ba7bdc53aedfe8433ab44ea1fc385a.jpg"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/na3411399d389",
@@ -309,7 +349,8 @@
       "url": "https://agora-web.jp/archives/261120084719.html",
       "title": "『VIVANT』の別班は何をしていたのか：コロナでも戦争は止まらない",
       "source": "agora",
-      "published": "2026-11-20T15:00:00Z"
+      "published": "2026-11-20T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/11/1eee2261e7dd115429ed6379fd082901.jpg"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n5e72ff5911af",
@@ -321,7 +362,8 @@
       "url": "https://agora-web.jp/archives/261119062601.html",
       "title": "TSMCだけ守っても足りない：売られる位置情報と経済安全保障の死角",
       "source": "agora",
-      "published": "2026-11-19T15:00:00Z"
+      "published": "2026-11-19T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/11/b5cbf4a66cb5c021f717fbb99066612b.jpg"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n695ff58c81c8",
@@ -339,7 +381,8 @@
       "url": "https://agora-web.jp/archives/261118085242.html",
       "title": "匿名位置情報から自衛隊幹部の住所と氏名まで：スマホ位置情報が突く安全保障の死角",
       "source": "agora",
-      "published": "2026-11-18T15:00:00Z"
+      "published": "2026-11-18T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/11/33f03f8138756d861815bdfce612e8b8.jpg"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n9a6caf5628db",
@@ -369,7 +412,8 @@
       "url": "https://agora-web.jp/archives/261116063134.html",
       "title": "「年金だけでは暮らせない」という誤解：高齢者の資産と社会保障の矛盾",
       "source": "agora",
-      "published": "2026-11-16T15:00:00Z"
+      "published": "2026-11-16T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/11/6b509c4c58cf4e3a5655e8011720ab9e.jpg"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/nea1820887c1f",
@@ -387,7 +431,8 @@
       "url": "https://agora-web.jp/archives/261115115754.html",
       "title": "外国人労働者を増やす前に、日本の人手不足を疑え",
       "source": "agora",
-      "published": "2026-11-15T15:00:00Z"
+      "published": "2026-11-15T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/11/c8f5aee50424826c8b5f3c0c0fece66d.jpg"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/nfd3c579a330d",
