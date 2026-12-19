@@ -51,19 +51,63 @@ def date(value):
     if not parsed.tzinfo: parsed = parsed.replace(tzinfo=dt.timezone(dt.timedelta(hours=9)))
     return parsed.astimezone(dt.timezone.utc).isoformat().replace('+00:00', 'Z')
 
-def article(url, title, source, published):
+def article(url, title, source, published, image=None):
     url = canonical(url)
     if not valid(url, source): raise ValueError('Unexpected article URL')
     title = re.sub(r'\s+', ' ', html.unescape(title)).strip()
     if not title: raise ValueError('Empty article title')
-    return dict(url=url, title=title, source=source, published=date(published))
+    result = dict(url=url, title=title, source=source, published=date(published))
+    if image and safe_image(image): result['image'] = image
+    return result
+
+def safe_image(url):
+    try:
+        u = urllib.parse.urlsplit(url)
+        return u.scheme == 'https' and bool(u.hostname) and not u.username and not u.password and len(url) <= 2048
+    except ValueError:
+        return False
+
+class ImageMeta(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.image = None
+    def handle_starttag(self, tag, attrs):
+        if tag != 'meta': return
+        attrs = dict(attrs)
+        key = (attrs.get('property') or attrs.get('name') or '').lower()
+        if key in ('og:image', 'twitter:image', 'twitter:image:src') and not self.image:
+            self.image = attrs.get('content', '')
+
+def fetch_image(url):
+    # Only request already validated public article URLs, never arbitrary metadata URLs.
+    try:
+        body = fetch(url)
+        parser = ImageMeta()
+        parser.feed(body[:1_000_000])
+        if not parser.image: return None
+        candidate = urllib.parse.urljoin(url, html.unescape(parser.image))
+        return candidate if safe_image(candidate) else None
+    except Exception:
+        return None
+
+def enrich_images(rows, previous):
+    prior = {x.get('url'): x.get('image') for x in previous if isinstance(x, dict)}
+    targets = [x for x in rows if not x.get('image') and not prior.get(x['url'])]
+    # Bound requests and execution time; old image metadata is retained on merge.
+    targets = targets[:45]
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+        results = list(pool.map(lambda row: fetch_image(row['url']), targets))
+    for row, image in zip(targets, results):
+        if image: row['image'] = image
 
 def parse_rss(body, source):
     root = ET.fromstring(body)
     if root.tag != 'rss' or root.find('channel') is None: raise ValueError('Not an RSS feed')
     rows = []
     for item in root.findall('./channel/item'):
-        rows.append(article(item.findtext('link', ''), item.findtext('title', ''), source, item.findtext('pubDate', '')))
+        media = item.find('{http://search.yahoo.com/mrss/}thumbnail') or item.find('{http://search.yahoo.com/mrss/}content')
+        image = media.get('url') if media is not None else None
+        rows.append(article(item.findtext('link', ''), item.findtext('title', ''), source, item.findtext('pubDate', ''), image))
     return rows
 
 class Links(HTMLParser):
@@ -154,7 +198,7 @@ def merge(old, incoming):
     merged = {}
     for row in old + incoming:
         try:
-            clean = article(row['url'],row['title'],row['source'],row['published'])
+            clean = article(row['url'],row['title'],row['source'],row['published'],row.get('image'))
             merged[clean['url']] = clean
         except (ValueError, KeyError, TypeError): continue
     rows = sorted(merged.values(),key=lambda x:(x['published'],x['url']),reverse=True)
@@ -195,6 +239,7 @@ def main():
             except Exception as error:
                 statuses[source] = dict(status='error',count=0,lastSuccess=previous.get('lastSuccess'),url=SOURCES[source],error=str(error)[:250])
                 print(f'::warning::{source}: {error}')
+    enrich_images(incoming, old.get('articles', []))
     result = dict(schemaVersion=1,updatedAt=now,sources=statuses,articles=merge(old.get('articles',[]),incoming))
     OUTPUT.parent.mkdir(exist_ok=True)
     temp = OUTPUT.with_suffix('.tmp'); temp.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8'); temp.replace(OUTPUT)
