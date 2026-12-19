@@ -42,6 +42,12 @@ function render(){
    [favorite?'★解除':'☆お気に入り',()=>updateGroup(group,{favorite:!favorite}),'secondary'],
    ['削除',()=>{if(confirm(group.length>1?'この記事を全ての媒体から一覧削除しますか？':'この記事を削除しますか？')){const urls=new Set(group.map(x=>x.url));entries=entries.filter(x=>!urls.has(x.url));hidden=[...new Set([...hidden,...urls])];localStorage.setItem('george-reader-hidden',JSON.stringify(hidden));persist()}},'danger']
   ]){const button=document.createElement('button');button.textContent=label;button.className=cls;button.onclick=act;tools.append(button)}
+  const imageUrl=item.image||item.thumbnail||item.thumbnailUrl||group.map(x=>x.image||x.thumbnail||x.thumbnailUrl).find(Boolean);
+  if(typeof imageUrl==='string'){
+   try{const u=new URL(imageUrl);if(u.protocol==='https:'){
+    const picture=document.createElement('img');picture.src=u.href;picture.alt='';picture.loading='lazy';picture.decoding='async';picture.referrerPolicy='no-referrer';picture.className='article-thumbnail';picture.onerror=()=>picture.remove();li.append(picture);
+   }}catch{}
+  }
   li.append(a,meta,tools);
   if(group.length>1){
    const links=document.createElement('div');links.className='related';
