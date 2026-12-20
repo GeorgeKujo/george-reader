@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T07:40:11.104669Z",
+  "updatedAt": "2026-12-20T07:44:20.208278Z",
   "sources": {
     "note": {
       "status": "ok",
       "count": 25,
-      "lastSuccess": "2026-12-20T07:40:11.104669Z",
+      "lastSuccess": "2026-12-20T07:44:20.208278Z",
       "url": "https://note.com/g_kujo_ir/rss"
     },
     "agora": {
       "status": "ok",
       "count": 156,
-      "lastSuccess": "2026-12-20T07:40:11.104669Z",
+      "lastSuccess": "2026-12-20T07:44:20.208278Z",
       "url": "https://agora-web.jp/archives/author/george_kujo/",
       "pages": 5
     },
     "yahoo": {
       "status": "ok",
       "count": 26,
-      "lastSuccess": "2026-12-20T07:40:11.104669Z",
+      "lastSuccess": "2026-12-20T07:44:20.208278Z",
       "url": "https://news.yahoo.co.jp/search?p=%E4%B9%9D%E6%9D%A1%E4%B8%88%E4%BA%8C&ei=utf-8"
     }
   },
@@ -390,25 +390,29 @@
       "url": "https://note.com/g_kujo_ir/n/nea1820887c1f",
       "title": "コロナ対策禍の爪痕 第7回 子どもの体力はまだ戻らない――政府が2020年に警告していた「運動不足の代償」",
       "source": "note",
-      "published": "2026-11-15T22:00:00Z"
+      "published": "2026-11-15T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/336142077/rectangle_large_type_2_44e1b42c9c33a122256ee8c630676c83.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://news.yahoo.co.jp/articles/d6b777069bdf82a2bd5dc55c211b896f2267c284",
       "title": "東野圭吾さんの訃報で考える著作権と相続税の関係。日露戦争から120年続く制度を問い直す （九条丈二 社会制度・政策研究者）（シェアーズカフェ・オンライン）",
       "source": "yahoo",
-      "published": "2026-11-15T21:31:28Z"
+      "published": "2026-11-15T21:31:28Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261116-00010002-scafe-000-1-view.jpg?exp=10800"
     },
     {
       "url": "https://agora-web.jp/archives/261115115754.html",
       "title": "外国人労働者を増やす前に、日本の人手不足を疑え",
       "source": "agora",
-      "published": "2026-11-15T15:00:00Z"
+      "published": "2026-11-15T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/11/c8f5aee50424826c8b5f3c0c0fece66d.jpg"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/nfd3c579a330d",
       "title": "知られざる論文の世界 第10回 『トップガン』を見て空軍に入りたい？――海軍映画が軍人募集に与えた影響を論文で読む",
       "source": "note",
-      "published": "2026-11-14T22:00:00Z"
+      "published": "2026-11-14T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/336138078/rectangle_large_type_2_2664c16e5e8e429d94e5fcfc967d1d42.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://agora-web.jp/archives/261114060044.html",
@@ -421,7 +425,8 @@
       "url": "https://note.com/g_kujo_ir/n/n7a9d3f5acf60",
       "title": "コロナは怖い、でも「打ち手」は増やさない――ワクチン接種で潤った医療機関",
       "source": "note",
-      "published": "2026-11-13T22:00:00Z"
+      "published": "2026-11-13T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/333811613/rectangle_large_type_2_3d11f4fd1474c21c37ce03da75e46717.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://agora-web.jp/archives/261113084319.html",
@@ -434,7 +439,8 @@
       "url": "https://note.com/g_kujo_ir/n/nffb9edfc3396",
       "title": "コロナを映画・漫画・ゲーム・小説から読み直す 第7回 日本に蔓延した「コロナ脳ウイルス」――『バイオハザード』が現実になった日",
       "source": "note",
-      "published": "2026-11-12T22:00:00Z"
+      "published": "2026-11-12T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/335451732/rectangle_large_type_2_c460613931d279b810b277d728ab6e94.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://agora-web.jp/archives/261112050951.html",
@@ -447,13 +453,15 @@
       "url": "https://note.com/g_kujo_ir/n/n336eed0be457",
       "title": "論文を引用すれば科学的なのか？ 医師の解説に潜む「不確実性のロンダリング」",
       "source": "note",
-      "published": "2026-11-11T22:00:00Z"
+      "published": "2026-11-11T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/335006534/rectangle_large_type_2_ab64df6a6a4b9f827b21337ae4137ac5.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n4bfaab6304e1",
       "title": "コロナ後遺症は怖いが、ワクチン後遺症は怖くない？――御都合主義の科学",
       "source": "note",
-      "published": "2026-11-10T22:00:00Z"
+      "published": "2026-11-10T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/334571867/rectangle_large_type_2_ceb92c57a7e6f0699d1f28f933d56e5c.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://agora-web.jp/archives/261110100457.html",
@@ -466,7 +474,8 @@
       "url": "https://note.com/g_kujo_ir/n/ne3d8b215039c",
       "title": "「医療従事者の10％がコロナ後遺症」――論文一本で何が証明できるのか",
       "source": "note",
-      "published": "2026-11-09T22:00:00Z"
+      "published": "2026-11-09T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/334208129/rectangle_large_type_2_820cfb234b812bd3444c6596a07dbc51.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://agora-web.jp/archives/261109061711.html",
@@ -479,37 +488,43 @@
       "url": "https://note.com/g_kujo_ir/n/nd842f431afe8",
       "title": "厚労省の「詐欺的グラフ」――心筋炎834人の正体は、たった4人だった",
       "source": "note",
-      "published": "2026-11-08T22:00:00Z"
+      "published": "2026-11-08T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/333803822/rectangle_large_type_2_d0bf367f1c62b1c9be4a8695b96fbf60.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n16f87acfe23c",
       "title": "「コロナ脳」は本当に存在したのか 第7回 感染者数世界最多、それでも日本の対策は正しかったのか",
       "source": "note",
-      "published": "2026-11-07T23:00:00Z"
+      "published": "2026-11-07T23:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/332251794/rectangle_large_type_2_a68e6d35e9b0c4068bbd2c313664d5ad.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n23acedef845d",
       "title": "知られざる論文の世界 第9回 戦艦大和は箱の中で生き続けた――プラモデルの箱絵まで研究されていた ボックスアート編",
       "source": "note",
-      "published": "2026-11-06T22:00:00Z"
+      "published": "2026-11-06T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/331331176/rectangle_large_type_2_8198a6eb76961c9779d1c66f5e6f1f98.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n3df1989e1951",
       "title": "コロナを映画・漫画・ゲーム・小説から読み直す 第6回 「病院の決まりです」で許されるのか――『ア・フュー・グッドメン』が問う医療従事者の倫理",
       "source": "note",
-      "published": "2026-11-05T22:00:00Z"
+      "published": "2026-11-05T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/332653181/rectangle_large_type_2_e5ea73fa5f1406f2dc988acf955a650d.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n586d38bfe2ff",
       "title": "コロナ対策禍の爪痕 第6回 高齢者を守るはずの外出自粛が、フレイルを招いたのか",
       "source": "note",
-      "published": "2026-11-04T22:00:00Z"
+      "published": "2026-11-04T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/332256099/rectangle_large_type_2_32a7032c8a80e8e54d34ce7381e23f9e.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n36b81c05d7e1",
       "title": "コロナ脳は本当に存在したのか 第6回 専門家も「コロナ脳」になったのか――感染症だけを見て、社会全体を見失う",
       "source": "note",
-      "published": "2026-11-03T22:00:00Z"
+      "published": "2026-11-03T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/331193762/rectangle_large_type_2_91459b091c99fe88eb8cf0b68dfc5aa5.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://agora-web.jp/archives/261102052752.html",
@@ -522,7 +537,8 @@
       "url": "https://news.yahoo.co.jp/articles/f1e001bb1150585f4cc17bd2c81a67db2af16926",
       "title": "高齢者の医療・介護に40兆円、そのわずか0.5%で医療的ケア児と家族にできること （九条丈二 社会制度・政策研究者）（シェアーズカフェ・オンライン）",
       "source": "yahoo",
-      "published": "2026-11-01T21:30:50Z"
+      "published": "2026-11-01T21:30:50Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261102-00010000-scafe-000-1-view.jpg?exp=10800"
     },
     {
       "url": "https://agora-web.jp/archives/261101120127.html",
@@ -535,19 +551,22 @@
       "url": "https://note.com/g_kujo_ir/n/n131e6c3011be",
       "title": "知られざる論文の世界 第8回 ガンプラは誰が作ったのか――ニッパーとヤスリで広がったガンダムの世界",
       "source": "note",
-      "published": "2026-11-01T00:01:12Z"
+      "published": "2026-11-01T00:01:12Z",
+      "image": "https://assets.st-note.com/production/uploads/images/330783043/rectangle_large_type_2_de9ac173ebad9af5e5f67dce8b2fe40c.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n8a23affd7d53",
       "title": "コロナ対策禍の爪痕 第5回 患者のQOLはどこへ消えた？――日本と北米の病院を分ける面会制限",
       "source": "note",
-      "published": "2026-10-31T03:00:00Z"
+      "published": "2026-10-31T03:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/330447360/rectangle_large_type_2_245b4397f39ea6729715012d65d01d0c.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n04f03f065ad2",
       "title": "コロナを映画・漫画・ゲーム・小説から読み直す第5回 『パトレイバー2』とコロナ――「非常事態」は誰が作るのか",
       "source": "note",
-      "published": "2026-10-29T22:00:00Z"
+      "published": "2026-10-29T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/328422453/rectangle_large_type_2_d1e67db16bd12efd3e74d5c3ff86c63a.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://agora-web.jp/archives/261028063347.html",
@@ -560,13 +579,15 @@
       "url": "https://note.com/g_kujo_ir/n/n8468baeae2c5",
       "title": "コロナ脳は本当に存在したのか 第5回 感染したのは「自業自得」だったのか――病気まで自己責任にした心理",
       "source": "note",
-      "published": "2026-10-27T22:00:00Z"
+      "published": "2026-10-27T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/328460774/rectangle_large_type_2_638ae1879f45d00cfb954be13ceadd35.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n5f9914343d7b",
       "title": "知られざる論文の世界 第7回 島耕作はなぜあんなにモテるのか――学術論文が本気で分析",
       "source": "note",
-      "published": "2026-10-27T08:00:00Z"
+      "published": "2026-10-27T08:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/328984629/rectangle_large_type_2_89951ac2760677ad4ba1c35204f2b169.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://agora-web.jp/archives/261026064107.html",
@@ -579,19 +600,22 @@
       "url": "https://note.com/g_kujo_ir/n/nfb6082f00386",
       "title": "コロナ対策禍の爪痕 第4回 学校は再開した。子どもの心は戻ったのか――自殺・摂食障害と精神科受診",
       "source": "note",
-      "published": "2026-10-26T08:00:00Z"
+      "published": "2026-10-26T08:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/328423864/rectangle_large_type_2_4e059c33fe3283682f3788c38e2f21a7.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://news.yahoo.co.jp/articles/06b154a0fb4a2534383ce1a1c4c858759a304060",
       "title": "だんじり事故で2人死亡「自己責任か禁止か」では見えない責任と補償の話 （九条丈二 社会制度・政策研究者）（シェアーズカフェ・オンライン）",
       "source": "yahoo",
-      "published": "2026-10-25T21:30:42Z"
+      "published": "2026-10-25T21:30:42Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261026-00010000-scafe-000-1-view.jpg?exp=10800"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n388462e97d7c",
       "title": "知られざる論文の世界 第6回 ガミラスの遊星爆弾で地球の海は消えるのか？――『宇宙戦艦ヤマト』から読む惑星科学",
       "source": "note",
-      "published": "2026-10-24T22:30:48Z"
+      "published": "2026-10-24T22:30:48Z",
+      "image": "https://assets.st-note.com/production/uploads/images/327054627/rectangle_large_type_2_80898aa3f3c704bf4d84e7b7aff2feb7.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://agora-web.jp/archives/261023095355.html",
@@ -611,19 +635,22 @@
       "url": "https://note.com/g_kujo_ir/n/nae74d78c4beb",
       "title": "コロナ脳は本当に存在したのか 第4回 ――「感染対策」はいつから善悪の問題になったのか",
       "source": "note",
-      "published": "2026-10-21T22:00:00Z"
+      "published": "2026-10-21T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/326972190/rectangle_large_type_2_fcca37102e939fe11a05699fd60b902a.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/nf7cbed56986d",
       "title": "知られざる論文の世界 第6回 『銀河英雄伝説』は政治学、『アルスラーン戦記』は歴史学――田中芳樹を論文で読む",
       "source": "note",
-      "published": "2026-10-20T22:00:00Z"
+      "published": "2026-10-20T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/326581202/rectangle_large_type_2_0bc325048492f6e240f871d3ceb1a060.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/nd7ca3befa48d",
       "title": "コロナを映画・漫画・ゲーム・小説から読み直す 第4回 コロナはゴジラだったのか――なぜ私たちは「人災」を「災厄」として記憶したいのか",
       "source": "note",
-      "published": "2026-10-20T08:00:00Z"
+      "published": "2026-10-20T08:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/326239122/rectangle_large_type_2_84aa674012388b32f782d952c7f711ea.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://agora-web.jp/archives/261019065542.html",
@@ -636,19 +663,22 @@
       "url": "https://note.com/g_kujo_ir/n/nb1815f867fc4",
       "title": "コロナ脳は本当に存在したのか 第3回 「医療従事者ありがとう。でも近寄らないで」――感染恐怖が「人」に貼り付くとき",
       "source": "note",
-      "published": "2026-10-18T22:30:00Z"
+      "published": "2026-10-18T22:30:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/325941651/rectangle_large_type_2_8a25f9859be52d8b2f013a2e85a9bc8b.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/na3e7688b1132",
       "title": "知られざる論文の世界 第5回 外国人研究者は『テルマエ・ロマエ』をどう読んだのか",
       "source": "note",
-      "published": "2026-10-17T22:30:00Z"
+      "published": "2026-10-17T22:30:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/324074699/rectangle_large_type_2_95edf2f02c090148344792afe6e87748.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n947d8d4f3d6b",
       "title": "コロナ対策禍の爪痕 第3回 出産は先送りできても、年齢は戻らない――失われた出生は取り戻せたのか",
       "source": "note",
-      "published": "2026-10-17T08:30:00Z"
+      "published": "2026-10-17T08:30:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/325363668/rectangle_large_type_2_d8cd89fa42ffbe253cd2f8fa5497b399.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://agora-web.jp/archives/261016121012.html",
@@ -661,19 +691,22 @@
       "url": "https://note.com/g_kujo_ir/n/n8b287351c84e",
       "title": "コロナ対策禍の爪痕 第2回 結婚を減らせば、子どもも減る――失われた「若い数年間」",
       "source": "note",
-      "published": "2026-10-15T22:00:00Z"
+      "published": "2026-10-15T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/324781772/rectangle_large_type_2_476c45772c26301c1b7e1df2e301ec34.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/nb8173f239a49",
       "title": "コロナを映画・漫画・ゲーム・小説から読み直す第3回 あなたの周りにコロナ死者は何人いたか――『となり町戦争』から考える「見えない戦場」",
       "source": "note",
-      "published": "2026-10-15T03:00:00Z"
+      "published": "2026-10-15T03:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/324076468/rectangle_large_type_2_9bd338c650f9541174600c5e9f766949.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://news.yahoo.co.jp/articles/612a3a08530188c3a859b9771c78e3165d6ef8b9",
       "title": "「男女平等117位」は何を測った順位か ジェンダーギャップ指数の落とし穴 （九条丈二 社会制度・政策研究者）（シェアーズカフェ・オンライン）",
       "source": "yahoo",
-      "published": "2026-10-14T21:30:14Z"
+      "published": "2026-10-14T21:30:14Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261015-00010000-scafe-000-1-view.jpg?exp=10800"
     },
     {
       "url": "https://agora-web.jp/archives/261014091537.html",
@@ -686,13 +719,15 @@
       "url": "https://note.com/g_kujo_ir/n/neb3ec0ae0013",
       "title": "知られざる論文の世界 第4回 『SLAM DUNK』を論文で読む――72頁の無音から鎌倉の聖地巡礼まで",
       "source": "note",
-      "published": "2026-10-14T03:00:00Z"
+      "published": "2026-10-14T03:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/324072014/rectangle_large_type_2_fcefc57386f77ef4410b2c91d48345dd.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://news.yahoo.co.jp/articles/402ae516d563edbc39481e1f0e14991151beb6e5",
       "title": "年300万円の認知症薬が自宅注射へ 「少し効く」に社会はいくら払うのか （九条丈二 社会制度・政策研究者）（シェアーズカフェ・オンライン）",
       "source": "yahoo",
-      "published": "2026-10-13T21:33:23Z"
+      "published": "2026-10-13T21:33:23Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261014-00010002-scafe-000-1-view.jpg?exp=10800"
     },
     {
       "url": "https://agora-web.jp/archives/261013090033.html",
@@ -705,7 +740,8 @@
       "url": "https://news.yahoo.co.jp/articles/2a670599f2b20248ebd5c8b15b2f29cb3300437e",
       "title": "内房線3か月不通、代行バスも足りない 災害時こそ「車の空席」を使えないか （九条丈二 社会制度・政策研究者）（シェアーズカフェ・オンライン）",
       "source": "yahoo",
-      "published": "2026-10-12T21:30:17Z"
+      "published": "2026-10-12T21:30:17Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261013-00010001-scafe-000-1-view.jpg?exp=10800"
     },
     {
       "url": "https://agora-web.jp/archives/261012050656.html",
@@ -718,13 +754,15 @@
       "url": "https://note.com/g_kujo_ir/n/n991bdfe1976b",
       "title": "「コロナ脳」は本当に存在したのか 第2回――なぜコロナ情報を見続けたのか 恐怖が恐怖を呼ぶ「COVID Stress Syndrome」",
       "source": "note",
-      "published": "2026-10-11T22:30:00Z"
+      "published": "2026-10-11T22:30:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/323307321/rectangle_large_type_2_503cabeec73b2588ac3179dc90c7512a.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/ne5c6343f1746",
       "title": "知られざる論文の世界 第3回 なぜドラクエとFFはこんなに違うのか――研究者が分解した「日本のRPG」",
       "source": "note",
-      "published": "2026-10-10T22:30:00Z"
+      "published": "2026-10-10T22:30:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/320095271/rectangle_large_type_2_a688e0254e2640731334479b3b216df6.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://agora-web.jp/archives/261009082309.html",
@@ -737,7 +775,8 @@
       "url": "https://note.com/g_kujo_ir/n/ndbe8dd07a5c5",
       "title": "「面会できる」は誰が保障するのか――医師2人との共著論文を公開しました",
       "source": "note",
-      "published": "2026-10-09T08:00:00Z"
+      "published": "2026-10-09T08:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/322236036/rectangle_large_type_2_7d2baa0c52cfa83c04e88289e54b4ff9.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://agora-web.jp/archives/261008063630.html",
@@ -750,7 +789,8 @@
       "url": "https://note.com/g_kujo_ir/n/n9fcc94bc3e71",
       "title": "知られざる論文の世界 第2回 青いクルマは事故りやすい？――論文を追ったら「Blue Impreza Bias」にたどり着いた",
       "source": "note",
-      "published": "2026-10-08T11:06:20Z"
+      "published": "2026-10-08T11:06:20Z",
+      "image": "https://assets.st-note.com/production/uploads/images/320075588/rectangle_large_type_2_75d365c63a23fdcf48686290d08f6af5.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://agora-web.jp/archives/261007091327.html",
@@ -763,13 +803,15 @@
       "url": "https://note.com/g_kujo_ir/n/n77dbb09bfe9d",
       "title": "「村人A」にクエストを――研究計画を公開します",
       "source": "note",
-      "published": "2026-10-07T03:00:00Z"
+      "published": "2026-10-07T03:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/321683493/rectangle_large_type_2_a871f523a790da72890fbace1dd717e2.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n5b39c7508355",
       "title": "「マスクをしないなら診ません」は許されるのか――病院の“お願い”を考える",
       "source": "note",
-      "published": "2026-10-06T22:00:00Z"
+      "published": "2026-10-06T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/321567936/rectangle_large_type_2_f23eb54c3b22201f21f4a76f7073c7fe.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://agora-web.jp/archives/261005070617.html",
@@ -789,7 +831,8 @@
       "url": "https://note.com/g_kujo_ir/n/na8b0872f3d00",
       "title": "コロナを映画・漫画・ゲーム・小説から読み直す第3回 恐怖を支配する者――『20世紀少年』からコロナ禍を読み直す",
       "source": "note",
-      "published": "2026-10-03T22:45:55Z"
+      "published": "2026-10-03T22:45:55Z",
+      "image": "https://assets.st-note.com/production/uploads/images/319669330/rectangle_large_type_2_afa738a506979aacd1f159a37b780262.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://agora-web.jp/archives/261002100027.html",
@@ -809,13 +852,15 @@
       "url": "https://note.com/g_kujo_ir/n/n4608d54786a6",
       "title": "コロナ対策禍の爪痕 第1回 少年院に入る子どもが増えている――あの休校は何を残したのか",
       "source": "note",
-      "published": "2026-09-30T22:00:00Z"
+      "published": "2026-09-30T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/319345557/rectangle_large_type_2_d66064e8f8be269ee020c4cb51126e65.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n4c345e251984",
       "title": "コロナ対策禍の爪痕 第0回 「あの時は仕方なかった」で終わらせない――コロナ対策禍の爪痕を追う",
       "source": "note",
-      "published": "2026-09-29T22:00:00Z"
+      "published": "2026-09-29T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/318950735/rectangle_large_type_2_7a55ec97b6fdf1954bb41eb58f118246.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://news.yahoo.co.jp/articles/257d131f67ed7a055024a4f8fbfddf5147b276ff",
