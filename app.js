@@ -49,7 +49,7 @@ function render(){
    }}catch{}
   }
   const content=document.createElement('div');content.className='article-content';content.append(a,meta,tools);
-  if(read)li.classList.add('is-read');
+  if(read)li.className+=' is-read';
   li.append(content);
   if(group.length>1){
    const links=document.createElement('div');links.className='related';
