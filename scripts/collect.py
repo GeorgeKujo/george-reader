@@ -93,8 +93,11 @@ def fetch_image(url):
 def enrich_images(rows, previous):
     prior = {x.get('url'): x.get('image') for x in previous if isinstance(x, dict)}
     targets = [x for x in rows if not x.get('image') and not prior.get(x['url'])]
-    # Bound requests and execution time; old image metadata is retained on merge.
-    targets = targets[:45]
+    # Rotate the batch so old articles are eventually visited even if recent
+    # articles have no accessible image (and would otherwise starve the queue).
+    if targets:
+        offset = (int(time.time()) // (6 * 3600) * 45) % len(targets)
+        targets = (targets[offset:] + targets[:offset])[:45]
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
         results = list(pool.map(lambda row: fetch_image(row['url']), targets))
     for row, image in zip(targets, results):
@@ -200,6 +203,9 @@ def merge(old, incoming):
     for row in old + incoming:
         try:
             clean = article(row['url'],row['title'],row['source'],row['published'],row.get('image'))
+            previous = merged.get(clean['url'])
+            if previous and previous.get('image') and not clean.get('image'):
+                clean['image'] = previous['image']
             merged[clean['url']] = clean
         except (ValueError, KeyError, TypeError): continue
     rows = sorted(merged.values(),key=lambda x:(x['published'],x['url']),reverse=True)
@@ -240,8 +246,9 @@ def main():
             except Exception as error:
                 statuses[source] = dict(status='error',count=0,lastSuccess=previous.get('lastSuccess'),url=SOURCES[source],error=str(error)[:250])
                 print(f'::warning::{source}: {error}')
-    enrich_images(incoming, old.get('articles', []))
-    result = dict(schemaVersion=1,updatedAt=now,sources=statuses,articles=merge(old.get('articles',[]),incoming))
+    articles = merge(old.get('articles', []), incoming)
+    enrich_images(articles, old.get('articles', []))
+    result = dict(schemaVersion=1,updatedAt=now,sources=statuses,articles=articles)
     OUTPUT.parent.mkdir(exist_ok=True)
     temp = OUTPUT.with_suffix('.tmp'); temp.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8'); temp.replace(OUTPUT)
     print(json.dumps({s:v['status'] for s,v in statuses.items()}),len(result['articles']),'articles')
