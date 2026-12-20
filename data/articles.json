@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T12:34:34.123391Z",
+  "updatedAt": "2026-12-20T21:44:23.779492Z",
   "sources": {
     "note": {
       "status": "ok",
       "count": 25,
-      "lastSuccess": "2026-12-20T12:34:34.123391Z",
+      "lastSuccess": "2026-12-20T21:44:23.779492Z",
       "url": "https://note.com/g_kujo_ir/rss"
     },
     "agora": {
       "status": "ok",
       "count": 156,
-      "lastSuccess": "2026-12-20T12:34:34.123391Z",
+      "lastSuccess": "2026-12-20T21:44:23.779492Z",
       "url": "https://agora-web.jp/archives/author/george_kujo/",
       "pages": 5
     },
     "yahoo": {
       "status": "ok",
       "count": 26,
-      "lastSuccess": "2026-12-20T12:34:34.123391Z",
+      "lastSuccess": "2026-12-20T21:44:23.779492Z",
       "url": "https://news.yahoo.co.jp/search?p=%E4%B9%9D%E6%9D%A1%E4%B8%88%E4%BA%8C&ei=utf-8"
     }
   },
@@ -41,13 +41,15 @@
       "url": "https://note.com/g_kujo_ir/n/n8d6bdb5f25ab",
       "title": "コロナを映画・漫画・ゲーム・小説から読み直す 第15回『アイアムアヒーロー』後編――「みんなと一つになる」恐怖",
       "source": "note",
-      "published": "2026-12-18T22:00:00Z"
+      "published": "2026-12-18T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/351818602/rectangle_large_type_2_84847ff398c3108f6461d6893ef75689.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n466e964f1f7f",
       "title": "知られざる論文の世界 第13回 なぜ日本人は中国歴史物語が好きなのか――『三国志』から『キングダム』まで",
       "source": "note",
-      "published": "2026-12-17T22:00:00Z"
+      "published": "2026-12-17T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/350812874/rectangle_large_type_2_a113a3ba04411c539d03bb9139d844c6.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/ncfec5cd31167",
@@ -1114,145 +1116,169 @@
       "url": "https://agora-web.jp/archives/260804080650.html",
       "title": "「承認された薬」は本当に大丈夫か：株価が暴いた医学論文の不都合な真実",
       "source": "agora",
-      "published": "2026-08-04T15:00:00Z"
+      "published": "2026-08-04T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/08/a0abdad6bad442cf6d6c022ba586f8ba.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260801073848.html",
       "title": "映画『開戦前夜』が映す日本の弱点：コロナ対策にレッドチームはいたか",
       "source": "agora",
-      "published": "2026-08-01T15:00:00Z"
+      "published": "2026-08-01T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/08/584c7e4a1f405b71d8a7ab4479d59109.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260731083836.html",
       "title": "国家情報局の9閣僚に厚労相はいない：欠けている「感染症インテリジェンス」",
       "source": "agora",
-      "published": "2026-07-31T15:00:00Z"
+      "published": "2026-07-31T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/08/f1aee523211e28dc64adbae4ac591f7a.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260730043554.html",
       "title": "国家の過ちを正したのは12歳の少年だった：重巡インディアナポリス沈没から81年",
       "source": "agora",
-      "published": "2026-07-30T15:00:00Z"
+      "published": "2026-07-30T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/07/a44b2c5f39d9d2f6d7cc488c90930501.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260729073502.html",
       "title": "ゴミ箱を置く金はないが監視する金はある：渋谷区「ポイ捨て2,000円」の倒錯",
       "source": "agora",
-      "published": "2026-07-29T15:00:00Z"
+      "published": "2026-07-29T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/07/4db1e13ab882cc0d9f280419343b6887.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260726002706.html",
       "title": "ドコモはなぜ「つながる神話」を失ったのか：長年の顧客がauに逃げた日",
       "source": "agora",
-      "published": "2026-07-26T15:00:00Z"
+      "published": "2026-07-26T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/07/d7a05896d691a8ed62d7c1ea0bb9bf78.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260724081616.html",
       "title": "なぜ政府は「やりすぎ」を学ばないのか：謝ったら死ぬ国は学ばない",
       "source": "agora",
-      "published": "2026-07-24T15:00:00Z"
+      "published": "2026-07-24T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/07/759373fbb00084b72c45311c3addb650.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260723064230.html",
       "title": "次のパンデミック対策は本当に安全か：政府のコロナ採点表にない「やり過ぎの害」",
       "source": "agora",
-      "published": "2026-07-23T15:00:00Z"
+      "published": "2026-07-23T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/07/1b5536af65410e733b7fdbd5a79b0f57.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260722073443.html",
       "title": "花火大会は「無料の夏の風物詩」ではなくなった",
       "source": "agora",
-      "published": "2026-07-22T15:00:00Z"
+      "published": "2026-07-22T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/07/8f4da9f63230c24d347efa90ee57a6dc.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260720022501.html",
       "title": "診療報酬では守れない面会の権利：面会制限を追った私たちのBMJ共著論考",
       "source": "agora",
-      "published": "2026-07-20T15:00:00Z"
+      "published": "2026-07-20T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/07/05ea3ce3ea87a566ef3891d594a1069e.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260719103428.html",
       "title": "医療・介護という亡国の総動員体制：このままでは「医療介護敗戦」に向かう",
       "source": "agora",
-      "published": "2026-07-19T15:00:00Z"
+      "published": "2026-07-19T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/07/cd0f868cbda53434a19cb4800eda1541.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260717102709.html",
       "title": "なぜBSL-4施設を東京に置きたがるのか：「顔の見える関係」という時代錯誤",
       "source": "agora",
-      "published": "2026-07-17T15:00:00Z"
+      "published": "2026-07-17T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/07/BSL4.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260716062752.html",
       "title": "裁判に勝っても160円：判決を紙切れにする日本の司法",
       "source": "agora",
-      "published": "2026-07-16T15:00:00Z"
+      "published": "2026-07-16T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/07/0a2b902d341b0b512f218a982c421558.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260714091919.html",
       "title": "次は鯨か、馬刺しか、たこ焼きか？「食べてはいけない動物」が増えるお気持ち世界",
       "source": "agora",
-      "published": "2026-07-14T15:00:00Z"
+      "published": "2026-07-14T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/07/bc525b1e81476d08c2d4cba871c69760.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260713032359.html",
       "title": "サムスンに入るか、チキン屋か？ 韓ドラ『財閥家の末息子』に映る階層社会の現実",
       "source": "agora",
-      "published": "2026-07-13T15:00:00Z"
+      "published": "2026-07-13T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/07/e5e44204d34dfdc690aa76744b7a9657.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260711052216.html",
       "title": "犬猫は殺処分しても、食べてはいけないのか",
       "source": "agora",
-      "published": "2026-07-11T15:00:00Z"
+      "published": "2026-07-11T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/07/d7771ffd74ed95ca28d84ec835b8830f.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260710104543.html",
       "title": "犬猫食禁止法は「鯨を食べる日本」の論理を壊す",
       "source": "agora",
-      "published": "2026-07-10T15:00:00Z"
+      "published": "2026-07-10T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/07/b418cd8a6a0952a84c3f042a2b8861ea.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260709051509.html",
       "title": "ペンタゴンのピザ配達情報より危うい？ 防衛省市ヶ谷LUUP導入の情報保全リスク",
       "source": "agora",
-      "published": "2026-07-09T15:00:00Z"
+      "published": "2026-07-09T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/07/e3adb189dd0e64dd32132b9bc7226ca6.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260708084021.html",
       "title": "月9はもうブランドではない：フジテレビが失った「スターを預かる力」",
       "source": "agora",
-      "published": "2026-07-08T15:00:00Z"
+      "published": "2026-07-08T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/07/4f09719b2453a6c4909961444394f44a.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260707100021.html",
       "title": "家電量販店はなぜ小さいエアコンを売らないのか？ 畳数表示が生む過剰消費",
       "source": "agora",
-      "published": "2026-07-07T15:00:00Z"
+      "published": "2026-07-07T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/07/cc5eeea817cd6153fd1ff1e6cee1e788.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260706050841.html",
       "title": "日本には消費者保護行政があるのか：「泣き寝入り」で回る市場の正体",
       "source": "agora",
-      "published": "2026-07-06T15:00:00Z"
+      "published": "2026-07-06T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/07/c62bcfc420d4540f7c6a5f8c223f69dd.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260705090100.html",
       "title": "ANAはLCC化するのか：削られるサービス、見えない搭乗優先順位",
       "source": "agora",
-      "published": "2026-07-05T15:00:00Z"
+      "published": "2026-07-05T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/07/04_ANA.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260704015824.html",
       "title": "ANAは「取れない」、JALは「高い」：どちらがマシな裏切りか",
       "source": "agora",
-      "published": "2026-07-04T15:00:00Z"
+      "published": "2026-07-04T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/07/03_ANA.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260703071642.html",
       "title": "ANAマイルは私設通貨なのか：特典航空券に変えられないマイルをなぜ貯めるのか",
       "source": "agora",
-      "published": "2026-07-03T15:00:00Z"
+      "published": "2026-07-03T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/07/02_ANA.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260702064725.html",
@@ -1573,115 +1599,134 @@
       "url": "https://agora-web.jp/archives/260426102810.html",
       "title": "病院という聖域⑮（最終回）：責任不能社会をどう壊すか",
       "source": "agora",
-      "published": "2026-04-26T15:00:00Z"
+      "published": "2026-04-26T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/04/iStock-1180864284-1.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260424073805.html",
       "title": "病院という聖域⑭：空気に従う合理性——国民は被害者であり、担い手でもあった",
       "source": "agora",
-      "published": "2026-04-24T15:00:00Z"
+      "published": "2026-04-24T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/04/iStock-1177345686.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260421090642.html",
       "title": "病院という聖域（番外編）：ある読者の面会制限との闘いの記録",
       "source": "agora",
-      "published": "2026-04-21T15:00:00Z"
+      "published": "2026-04-21T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/04/iStock-883430458.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260416073708.html",
       "title": "病院という聖域⑬：専門家の暴走と歪められた政策判断",
       "source": "agora",
-      "published": "2026-04-16T15:00:00Z"
+      "published": "2026-04-16T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/04/iStock-1294736814.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260414062511.html",
       "title": "病院という聖域（番外編）：診療報酬が「面会禁止病院」に突きつけた請求書",
       "source": "agora",
-      "published": "2026-04-14T15:00:00Z"
+      "published": "2026-04-14T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/04/iStock-2190672735.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260407074309.html",
       "title": "病院という聖域⑫：接種ありきのコロナワクチン政策「設計思想」を問う",
       "source": "agora",
-      "published": "2026-04-07T15:00:00Z"
+      "published": "2026-04-07T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/04/iStock-1304806881.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260401084900.html",
       "title": "病院という聖域⑪：なぜ日本だけがマスクを外せなかったのか（後編）",
       "source": "agora",
-      "published": "2026-04-01T15:00:00Z"
+      "published": "2026-04-01T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/04/iStock-1346176779-e1775085634946.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260329100118.html",
       "title": "病院という聖域⑩：なぜ日本だけがマスクを外せなかったのか（前編）",
       "source": "agora",
-      "published": "2026-03-29T15:00:00Z"
+      "published": "2026-03-29T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/03/iStock-1225277081-e1774819008551.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260325084526.html",
       "title": "病院という聖域⑨：PCR偏重と発熱拒否が生んだ医療アクセス崩壊",
       "source": "agora",
-      "published": "2026-03-25T15:00:00Z"
+      "published": "2026-03-25T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/03/iStock-2185345100-e1774474577533.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260322100910.html",
       "title": "病院という聖域⑧：コロナ禍の帝王切開は医学的理由だったのか",
       "source": "agora",
-      "published": "2026-03-22T15:00:00Z"
+      "published": "2026-03-22T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/03/iStock-2211794005.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260317065336.html",
       "title": "病院という聖域（特別編）： 国際医療倫理誌が指摘する日本の面会制限とリベラリズム不在",
       "source": "agora",
-      "published": "2026-03-17T15:00:00Z"
+      "published": "2026-03-17T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/03/iStock-654353368.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260310062049.html",
       "title": "病院という聖域⑦：診療報酬政治の構造社会——保険料上昇「悪夢のスパイラル」",
       "source": "agora",
-      "published": "2026-03-10T15:00:00Z"
+      "published": "2026-03-10T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/03/iStock-2163616390-1.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260307060037.html",
       "title": "病院という聖域⑥：非営利の仮面とMS法人──相続・MCDB・保険料への転嫁",
       "source": "agora",
-      "published": "2026-03-07T15:00:00Z"
+      "published": "2026-03-07T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/03/iStock-187257743.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260305064442.html",
       "title": "病院という聖域⑤：隠された黒字──MS法人が作る財務の錯視",
       "source": "agora",
-      "published": "2026-03-05T15:00:00Z"
+      "published": "2026-03-05T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/03/iStock-450293517.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260301102622.html",
       "title": "病院という聖域④：医療法人のまやかしの透明性・制度が生む不可視化の構造",
       "source": "agora",
-      "published": "2026-03-01T15:00:00Z"
+      "published": "2026-03-01T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/03/iStock-825489696.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260222092125.html",
       "title": "病院という聖域（番外編）：消えた「特別扱い」日赤の理念とガバナンスの整合性",
       "source": "agora",
-      "published": "2026-02-23T15:00:00Z"
+      "published": "2026-02-23T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/02/2026-02-iStock-1582693186_230823.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260219070118.html",
       "title": "病院という聖域③：面会制限と財務のねじれ・日赤決算が示す構造",
       "source": "agora",
-      "published": "2026-02-19T15:00:00Z"
+      "published": "2026-02-19T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/02/2026-02-iStock-2213792942_190708-e1771544716390.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260213063722.html",
       "title": "病院という聖域②：日赤の面会緩和は人道原則への背反",
       "source": "agora",
-      "published": "2026-02-13T15:00:00Z"
+      "published": "2026-02-13T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/02/2026-02-iStock-2158753186_130917.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260201092422.html",
       "title": "病院という聖域①：面会制限が守るものは、命か、それとも特権か",
       "source": "agora",
-      "published": "2026-02-03T15:00:00Z"
+      "published": "2026-02-03T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/02/2026-02-iStock-1361968958_030838-e1770153093247.jpg"
     }
   ]
 }
