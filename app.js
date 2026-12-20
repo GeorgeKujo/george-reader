@@ -48,9 +48,8 @@ function render(){
     const picture=document.createElement('img');picture.src=u.href;picture.alt='';picture.loading='lazy';picture.decoding='async';picture.referrerPolicy='no-referrer';picture.className='article-thumbnail';picture.onerror=()=>picture.remove();li.append(picture);
    }}catch{}
   }
-  const content=document.createElement('div');content.className='article-content';content.append(a,meta,tools);
   if(read)li.className+=' is-read';
-  li.append(content);
+  li.append(a,meta,tools);
   if(group.length>1){
    const links=document.createElement('div');links.className='related';
    const label=document.createElement('span');label.textContent='読む媒体を選ぶ: ';links.append(label);
