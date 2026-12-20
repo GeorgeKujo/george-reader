@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T07:44:20.208278Z",
+  "updatedAt": "2026-12-20T12:34:34.123391Z",
   "sources": {
     "note": {
       "status": "ok",
       "count": 25,
-      "lastSuccess": "2026-12-20T07:44:20.208278Z",
+      "lastSuccess": "2026-12-20T12:34:34.123391Z",
       "url": "https://note.com/g_kujo_ir/rss"
     },
     "agora": {
       "status": "ok",
       "count": 156,
-      "lastSuccess": "2026-12-20T07:44:20.208278Z",
+      "lastSuccess": "2026-12-20T12:34:34.123391Z",
       "url": "https://agora-web.jp/archives/author/george_kujo/",
       "pages": 5
     },
     "yahoo": {
       "status": "ok",
       "count": 26,
-      "lastSuccess": "2026-12-20T07:44:20.208278Z",
+      "lastSuccess": "2026-12-20T12:34:34.123391Z",
       "url": "https://news.yahoo.co.jp/search?p=%E4%B9%9D%E6%9D%A1%E4%B8%88%E4%BA%8C&ei=utf-8"
     }
   },
@@ -1258,271 +1258,316 @@
       "url": "https://agora-web.jp/archives/260702064725.html",
       "title": "雨の日に傘を取り上げるANA：SFC改悪が壊したロイヤル顧客との信用",
       "source": "agora",
-      "published": "2026-07-02T15:00:00Z"
+      "published": "2026-07-02T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/07/76ffd7510589b022cca7a23add003912.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260701083146.html",
       "title": "国際医学誌は中立な神殿ではない：コクラン、製薬会社、医学誌の政治性",
       "source": "agora",
-      "published": "2026-07-01T15:00:00Z"
+      "published": "2026-07-01T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/07/03image.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260630050519.html",
       "title": "W杯恒例の渋谷乱痴気騒ぎは共同体を失った日本の「根無草祭り」なのか",
       "source": "agora",
-      "published": "2026-06-30T15:00:00Z"
+      "published": "2026-06-30T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/07/5874dfe0dc7567d24df6cff5186a2d19.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260629055035.html",
       "title": "税金で研究し、無償で査読し、金を払って読む：学術出版ビジネスの不都合な真実",
       "source": "agora",
-      "published": "2026-06-29T15:00:00Z"
+      "published": "2026-06-29T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/06/02image.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260628013737.html",
       "title": "Lancet掲載は印籠ではない：コロナ禍で乱用された医学誌とエビデンスの権威",
       "source": "agora",
-      "published": "2026-06-28T15:00:00Z"
+      "published": "2026-06-28T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/06/01image.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260627065541.html",
       "title": "渋滞地獄の千葉県西部：熊谷知事が明かした戦犯の正体",
       "source": "agora",
-      "published": "2026-06-27T15:00:00Z"
+      "published": "2026-06-27T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/06/d45deec48abd17c5eac2a6a266676b79.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260626092254.html",
       "title": "W杯美談とコロナ対策禍：日本人は誰も見ていなくてもごみを拾うのか",
       "source": "agora",
-      "published": "2026-06-26T15:00:00Z"
+      "published": "2026-06-26T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/06/d7ff3906e57b316123e1600adf024faa.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260624093004.html",
       "title": "明月院ブルーは戦後生まれだった：紫陽花に見る「伝統」の正体",
       "source": "agora",
-      "published": "2026-06-24T15:00:00Z"
+      "published": "2026-06-24T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/06/agora_ajisai_thumbnail_best-e1782340597570.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260623062119.html",
       "title": "オービス盗難を笑ってはいけない：警察不信が生む近未来「正義の闇バイト」",
       "source": "agora",
-      "published": "2026-06-23T15:00:00Z"
+      "published": "2026-06-23T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/06/saitama_obis.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260620040558.html",
       "title": "赤ん坊の食事を迷惑がる国で、少子化対策などできるのか",
       "source": "agora",
-      "published": "2026-06-20T15:00:00Z"
+      "published": "2026-06-20T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/06/A8E65CE9-3941-433B-BF00-CE9C04202952.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260619082349.html",
       "title": "自衛隊を社会の外に置くな：少子化時代に必要な日本版ROTCと予備役企業支援",
       "source": "agora",
-      "published": "2026-06-19T15:00:00Z"
+      "published": "2026-06-19T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/06/jieitai_ROTC-e1781906843429.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260618051656.html",
       "title": "自衛官への敬意を「制度」に変えよ：議員が侮辱する国で、誰が国を守るのか",
       "source": "agora",
-      "published": "2026-06-18T15:00:00Z"
+      "published": "2026-06-18T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/06/8BC3A894-5720-4FF8-A2CB-D3212B0B114A-e1781822318696.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260617084643.html",
       "title": "日本ラリーの細い道：勝田貴元はなぜフィンランドへ行かなければならなかったのか",
       "source": "agora",
-      "published": "2026-06-17T15:00:00Z"
+      "published": "2026-06-17T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/06/A-Rally-to-Remember-_-WRC-Safari-Rally-Kenya-2026-_-TGR-WRT-Weekend-Highlights-1280_720-e1781726030306.png"
     },
     {
       "url": "https://agora-web.jp/archives/260616070005.html",
       "title": "トヨタがル・マンで勝っても、W杯の引き分けに勝てない「自動車大国」",
       "source": "agora",
-      "published": "2026-06-16T15:00:00Z"
+      "published": "2026-06-16T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/06/654434af85f68646b54c61bac363cf0a.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260615063020.html",
       "title": "病院のキャンセル料にまつわる誤解と予約患者の待ち時間",
       "source": "agora",
-      "published": "2026-06-15T15:00:00Z"
+      "published": "2026-06-15T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/06/iStock-949510200-e1781520662120.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260613052215.html",
       "title": "生レバーを食べる自由を返せ：危険を管理できない規制国家",
       "source": "agora",
-      "published": "2026-06-13T15:00:00Z"
+      "published": "2026-06-13T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/06/Gemini_Generated_Image_namareba-e1781354858913.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260609065636.html",
       "title": "ヤンキー踊りと呼ばれるYOSAKOIソーランは、なぜ学校行事になったのか",
       "source": "agora",
-      "published": "2026-06-09T15:00:00Z"
+      "published": "2026-06-09T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/06/2026_bg_img_04_pc2-e1781040350446.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260607090138.html",
       "title": "ANAの予約が消えた？ 「見えない予約」とシステム移行の落とし穴",
       "source": "agora",
-      "published": "2026-06-07T15:00:00Z"
+      "published": "2026-06-07T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/06/iStock-1152994871-e1780866956613.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260606060450.html",
       "title": "ANAは安い客を後回しにするのか：オーバーブッキング新約款の不都合な中身",
       "source": "agora",
-      "published": "2026-06-06T15:00:00Z"
+      "published": "2026-06-06T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/06/iStock-1478312265.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260605082220.html",
       "title": "日本は金産出国なのか：消費税還付が生む低リスク犯罪の温床",
       "source": "agora",
-      "published": "2026-06-05T15:00:00Z"
+      "published": "2026-06-05T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/06/iStock-1283221652-e1780693666603.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260601125942.html",
       "title": "コミュ障社会日本：ホテルチェックイン論争に見るコミュニケーション不全",
       "source": "agora",
-      "published": "2026-06-04T15:00:00Z"
+      "published": "2026-06-04T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/06/iStock-2217340744-e1780603745666.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260601130103.html",
       "title": "病院という聖域（番外編）：厚労省は日赤に舐められているのか",
       "source": "agora",
-      "published": "2026-06-01T15:00:00Z"
+      "published": "2026-06-01T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/06/20241125atrium.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260527013522.html",
       "title": "コロナと麻疹が示した感染症法の限界：人は感染対策のために生きるのではない",
       "source": "agora",
-      "published": "2026-05-27T15:00:00Z"
+      "published": "2026-05-27T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/05/iStock-2213776181-e1779917900151.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260526071741.html",
       "title": "麻疹患者を「バイオテロ犯」にする社会：感染症公表は誰を守るのか",
       "source": "agora",
-      "published": "2026-05-26T15:00:00Z"
+      "published": "2026-05-26T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/05/iStock-2273174043.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260525054147.html",
       "title": "国民皆保険は誰の金庫か：社会化された損失、私有化された利益（後編）",
       "source": "agora",
-      "published": "2026-05-25T15:00:00Z"
+      "published": "2026-05-25T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/05/iStock-1199194560.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260524111710.html",
       "title": "国民皆保険は誰の金庫か：社会化された損失、私有化された利益（前編）",
       "source": "agora",
-      "published": "2026-05-24T15:00:00Z"
+      "published": "2026-05-24T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/05/iStock-2234468480-e1779656375848.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260523061503.html",
       "title": "Nature誌の10年前の警告：「医薬品早期承認制度」の結果は打率ゼロ",
       "source": "agora",
-      "published": "2026-05-23T15:00:00Z"
+      "published": "2026-05-23T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/05/iStock-2271791927-e1779568370138.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260522050004.html",
       "title": "超高額医薬品の連発：低効能医薬品に保険適用の「出口」はあるか",
       "source": "agora",
-      "published": "2026-05-22T15:00:00Z"
+      "published": "2026-05-22T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/05/iStock-1713235417.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260517101835.html",
       "title": "ANA、SFC改悪のマーケティング戦略を問う⑨：ANAはなぜ日本人会員を切り捨てたのか",
       "source": "agora",
-      "published": "2026-05-17T15:00:00Z"
+      "published": "2026-05-17T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/05/iStock-696113808-e1779056383475.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260516042446.html",
       "title": "ANA、SFC改悪のマーケティング戦略を問う⑧：航空ロイヤリティから決済ロイヤリティへ",
       "source": "agora",
-      "published": "2026-05-16T15:00:00Z"
+      "published": "2026-05-16T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/05/iStock-498170329-1-e1778939627531.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260515051854.html",
       "title": "ANA、SFC改悪のマーケティング戦略を問う⑦：経済合理性と他社による代替路",
       "source": "agora",
-      "published": "2026-05-15T15:00:00Z"
+      "published": "2026-05-15T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/05/iStock-1992038024-e1778844667483.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260513054007.html",
       "title": "ANA、SFC改悪のマーケティング戦略を問う⑥：会員類型の再分解と改定の真の標的",
       "source": "agora",
-      "published": "2026-05-13T15:00:00Z"
+      "published": "2026-05-13T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/05/iStock-1718299081-e1778671015742.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260512082424.html",
       "title": "ANA、SFC改悪のマーケティング戦略を問う⑤：機能比較から見た改定の真の構造",
       "source": "agora",
-      "published": "2026-05-12T15:00:00Z"
+      "published": "2026-05-12T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/05/iStock-2168656639-e1778584558800.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260511061442.html",
       "title": "病院という聖域（番外編）：PCRに支配された「隔離医療」の現場",
       "source": "agora",
-      "published": "2026-05-11T15:00:00Z"
+      "published": "2026-05-11T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/05/iStock-685226484-1-e1778531862558.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260510120409.html",
       "title": "病院という聖域（番外編）：面会制限緩和に悩む病院への処方箋（テンプレ付）",
       "source": "agora",
-      "published": "2026-05-10T15:00:00Z"
+      "published": "2026-05-10T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/05/iStock-1180866330-e1778451463935.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260508082438.html",
       "title": "感染症有事と安全保障の交差点③：9条論争を超えた危機管理国家の設計図",
       "source": "agora",
-      "published": "2026-05-08T15:00:00Z"
+      "published": "2026-05-08T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2025/12/2025-12-iStock-520661405-1_191234-e1778238031173.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260507054223.html",
       "title": "感染症有事と安全保障の交差点②：80年変わらない日本的失敗の構造",
       "source": "agora",
-      "published": "2026-05-07T15:00:00Z"
+      "published": "2026-05-07T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/05/iStock-1417388138-e1778155614331.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260506071827.html",
       "title": "感染症有事と安全保障の交差点①：「医療崩壊」という誤診",
       "source": "agora",
-      "published": "2026-05-06T15:00:00Z"
+      "published": "2026-05-06T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/05/iStock-2238291839-e1778101650551.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260504111429.html",
       "title": "駅前医療モールは地域医療か、それとも金融商品か",
       "source": "agora",
-      "published": "2026-05-04T15:00:00Z"
+      "published": "2026-05-04T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/05/iStock-1155221848-e1777897293966.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260503095251.html",
       "title": "高齢者医療の限界（後編）：「おま老」と反サロを超えて",
       "source": "agora",
-      "published": "2026-05-03T15:00:00Z"
+      "published": "2026-05-03T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/05/Gemini_Generated_Image_mhin81mhin81mhin-e1777846215559.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260502053153.html",
       "title": "高齢者医療の限界（前編）：「子が親を支える」論の落とし穴",
       "source": "agora",
-      "published": "2026-05-02T15:00:00Z"
+      "published": "2026-05-02T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2023/12/2023-12-iStock-1291539112-1_060929-e1777758898347.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260501095615.html",
       "title": "ANA、SFC改悪のマーケティング戦略を問う④：問われるロイヤリティ戦略の本質",
       "source": "agora",
-      "published": "2026-05-01T15:00:00Z"
+      "published": "2026-05-01T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/05/iStock-2191009150-e1777682441622.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260430043932.html",
       "title": "ANA、SFC改悪のマーケティング戦略を問う③：SFC改定とJGC戦略の分岐点",
       "source": "agora",
-      "published": "2026-04-30T15:00:00Z"
+      "published": "2026-04-30T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/05/iStock-1345791845-e1777545368691.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260429104942.html",
       "title": "ANA、SFC改悪のマーケティング戦略を問う②：見落とされる出張者の実態",
       "source": "agora",
-      "published": "2026-04-29T15:00:00Z"
+      "published": "2026-04-29T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/04/iStock-896574062-e1777497377602.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260428073909.html",
       "title": "ANA、SFC改悪のマーケティング戦略を問う①：失われる「準プラチナ層」",
       "source": "agora",
-      "published": "2026-04-28T15:00:00Z"
+      "published": "2026-04-28T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/04/iStock-2189875364-e1782428298160.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260426102810.html",
