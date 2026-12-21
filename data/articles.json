@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T05:52:00.439516Z",
+  "updatedAt": "2026-12-21T15:43:16.903269Z",
   "sources": {
     "note": {
       "status": "ok",
       "count": 25,
-      "lastSuccess": "2026-12-21T05:52:00.439516Z",
+      "lastSuccess": "2026-12-21T15:43:16.903269Z",
       "url": "https://note.com/g_kujo_ir/rss"
     },
     "agora": {
       "status": "ok",
       "count": 156,
-      "lastSuccess": "2026-12-21T05:52:00.439516Z",
+      "lastSuccess": "2026-12-21T15:43:16.903269Z",
       "url": "https://agora-web.jp/archives/author/george_kujo/",
       "pages": 5
     },
     "yahoo": {
       "status": "ok",
       "count": 26,
-      "lastSuccess": "2026-12-21T05:52:00.439516Z",
+      "lastSuccess": "2026-12-21T15:43:16.903269Z",
       "url": "https://news.yahoo.co.jp/search?p=%E4%B9%9D%E6%9D%A1%E4%B8%88%E4%BA%8C&ei=utf-8"
     }
   },
@@ -27,7 +27,8 @@
       "url": "https://note.com/g_kujo_ir/n/n5ee456ea6ae6",
       "title": "強制された帝王切開と医療倫理 第2回 腹を切るほどの絶対リスクだったのか",
       "source": "note",
-      "published": "2026-12-20T22:00:00Z"
+      "published": "2026-12-20T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/352339352/rectangle_large_type_2_952967bd5e13b0d92303822ec59860f2.jpeg?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/na4d8054d9268",
@@ -61,19 +62,22 @@
       "url": "https://note.com/g_kujo_ir/n/ncfec5cd31167",
       "title": "「コロナ脳」は本当に存在したのか 第10回 専門家はいつから「預言者」になったのか――感染対策が宗教になるとき",
       "source": "note",
-      "published": "2026-12-16T22:00:00Z"
+      "published": "2026-12-16T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/350809487/rectangle_large_type_2_6e71c9eae87bfe425f098d4a4feb9a9e.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://agora-web.jp/archives/261216091928.html",
       "title": "マイナ保険証を拒否する自由、その費用は誰が払うのか",
       "source": "agora",
-      "published": "2026-12-16T15:00:00Z"
+      "published": "2026-12-16T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/12/f09918bbb713c20687980706faff3bed.jpg"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n3848855eef1e",
       "title": "コロナ対策禍の爪痕 第10回 100兆円のコロナ対策費はどこへ行ったのか――円安、株高、不動産高という数年遅れの請求書",
       "source": "note",
-      "published": "2026-12-15T22:00:00Z"
+      "published": "2026-12-15T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/350207537/rectangle_large_type_2_ac28d5e3bf8edd205acbd492f6d3b934.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n77002ae21b58",
@@ -401,43 +405,50 @@
       "url": "https://news.yahoo.co.jp/articles/ac5e78d0899ff9247b63dd72d3de3ab7fb831fa3",
       "title": "ガソリン170円の裏に補助金50円超 月3000億円の「見えない値引き」（九条丈二 社会制度・政策研究者）（シェアーズカフェ・オンライン）",
       "source": "yahoo",
-      "published": "2026-11-18T21:33:04Z"
+      "published": "2026-11-18T21:33:04Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261119-00010001-scafe-000-1-view.jpg?exp=10800"
     },
     {
       "url": "https://agora-web.jp/archives/261118085242.html",
       "title": "匿名位置情報から自衛隊幹部の住所と氏名まで：スマホ位置情報が突く安全保障の死角",
       "source": "agora",
-      "published": "2026-11-18T15:00:00Z"
+      "published": "2026-11-18T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/11/33f03f8138756d861815bdfce612e8b8.jpg"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n9a6caf5628db",
       "title": "コロナ死で保険金は倍額――死亡認定を取り巻いた「お金」の仕組み",
       "source": "note",
-      "published": "2026-11-17T22:00:00Z"
+      "published": "2026-11-17T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/336991741/rectangle_large_type_2_be66b9fa45d106dbf9ccc09805d7b774.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://news.yahoo.co.jp/articles/67c2a7fe626f0f06fc5e6983bbe3dfee5ea7c7ef",
       "title": "海ほたる「今年46回閉鎖」の波紋。一般人を締め出す全面閉鎖は本当に不可避なのか （九条丈二 社会制度・政策研究者）（シェアーズカフェ・オンライン）",
       "source": "yahoo",
-      "published": "2026-11-17T21:30:23Z"
+      "published": "2026-11-17T21:30:23Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261118-00010002-scafe-000-1-view.jpg?exp=10800"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/n6ddf8d9b894c",
       "title": "コロナ陽性で10万円――PCR検査を取り巻いた「お金」の仕組み",
       "source": "note",
-      "published": "2026-11-16T22:00:00Z"
+      "published": "2026-11-16T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/336988088/rectangle_large_type_2_e070531030443f1d6801e9615a768dac.png?fit=bounds&quality=85&width=1280"
     },
     {
       "url": "https://news.yahoo.co.jp/articles/b996454d37550086e4dcc25adcaab95d55ea6c60",
       "title": "タイムズカーの流出から考える、不要な個人情報を「持たない」企業に有利な制度の必要性 （九条丈二 社会制度・政策研究者）（シェアーズカフェ・オンライン）",
       "source": "yahoo",
-      "published": "2026-11-16T21:30:23Z"
+      "published": "2026-11-16T21:30:23Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261117-00010001-scafe-000-1-view.jpg?exp=10800"
     },
     {
       "url": "https://agora-web.jp/archives/261116063134.html",
       "title": "「年金だけでは暮らせない」という誤解：高齢者の資産と社会保障の矛盾",
       "source": "agora",
-      "published": "2026-11-16T15:00:00Z"
+      "published": "2026-11-16T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/11/6b509c4c58cf4e3a5655e8011720ab9e.jpg"
     },
     {
       "url": "https://note.com/g_kujo_ir/n/nea1820887c1f",
@@ -919,19 +930,22 @@
       "url": "https://news.yahoo.co.jp/articles/257d131f67ed7a055024a4f8fbfddf5147b276ff",
       "title": "カルテは誰のもの？ 自分の診療記録を見るのに「開示請求」が必要な日本 （九条丈二 社会制度・政策研究者）（シェアーズカフェ・オンライン）",
       "source": "yahoo",
-      "published": "2026-09-29T21:32:20Z"
+      "published": "2026-09-29T21:32:20Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20260930-00010000-scafe-000-1-view.jpg?exp=10800"
     },
     {
       "url": "https://news.yahoo.co.jp/articles/2906cc485d4154468a790d8b7c249b5d0f2a0590",
       "title": "0歳児保育に月47万円 家庭保育に「月20万円」を配る選択肢も比較すべきでは？ （九条丈二 社会制度・政策研究者）（シェアーズカフェ・オンライン）",
       "source": "yahoo",
-      "published": "2026-09-28T21:33:36Z"
+      "published": "2026-09-28T21:33:36Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20260929-00010000-scafe-000-1-view.jpg?exp=10800"
     },
     {
       "url": "https://news.yahoo.co.jp/articles/784204cf37df4cac9bec58fd598e6a964078c31d",
       "title": "牛乳余りなのに、なぜチーズの85％を輸入するのか 日本の酪農政策のねじれ （九条丈二 社会制度・政策研究者）（シェアーズカフェ・オンライン）",
       "source": "yahoo",
-      "published": "2026-09-27T21:31:45Z"
+      "published": "2026-09-27T21:31:45Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20260928-00010000-scafe-000-1-view.jpg?exp=10800"
     },
     {
       "url": "https://agora-web.jp/archives/260926034343.html",
@@ -951,7 +965,8 @@
       "url": "https://news.yahoo.co.jp/articles/614d447c23691d0ab665d5bbcacdc17414be4482",
       "title": "千葉県北西部はなぜこんなに渋滞するのか？16年間止まった土地収用の影響（九条丈二 社会制度・政策研究者）（シェアーズカフェ・オンライン）",
       "source": "yahoo",
-      "published": "2026-09-23T21:30:16Z"
+      "published": "2026-09-23T21:30:16Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20260924-00010001-scafe-000-1-view.jpg?exp=10800"
     },
     {
       "url": "https://agora-web.jp/archives/260923093108.html",
@@ -999,7 +1014,8 @@
       "url": "https://news.yahoo.co.jp/articles/2c5e603ce7d0bef280e2fd7873d01097add3a109",
       "title": "厚労省予算36.6兆円だけでは見えない 社会保障144兆円はなぜ一般会計より大きいのか（九条丈二 社会制度・政策研究者）（シェアーズカフェ・オンライン）",
       "source": "yahoo",
-      "published": "2026-09-16T21:32:22Z"
+      "published": "2026-09-16T21:32:22Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20260917-00010000-scafe-000-1-view.jpg?exp=10800"
     },
     {
       "url": "https://agora-web.jp/archives/260916081902.html",
@@ -1012,13 +1028,15 @@
       "url": "https://news.yahoo.co.jp/articles/1dac11be720ac3ea9b6ed8a9e576a32c6db92c93",
       "title": "年間2万円の再エネ賦課金、その先で誰が利益を得ているのか？ （九条丈二 社会制度・政策研究者）（シェアーズカフェ・オンライン）",
       "source": "yahoo",
-      "published": "2026-09-14T21:30:44Z"
+      "published": "2026-09-14T21:30:44Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20260915-00010000-scafe-000-1-view.jpg?exp=10800"
     },
     {
       "url": "https://news.yahoo.co.jp/articles/9e543e762acb6fc5266248163eb1bb9908cca86a",
       "title": "論文掲載に数十万円、査読はタダ？AI査読があぶり出した学術出版の仕組み （九条丈二 社会制度・政策研究者）（シェアーズカフェ・オンライン）",
       "source": "yahoo",
-      "published": "2026-09-13T21:30:49Z"
+      "published": "2026-09-13T21:30:49Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20260914-00010001-scafe-000-1-view.jpg?exp=10800"
     },
     {
       "url": "https://agora-web.jp/archives/260909083945.html",
@@ -1031,7 +1049,8 @@
       "url": "https://news.yahoo.co.jp/articles/6a591644287c9b8f74354caee157b24a05b91656",
       "title": "糖尿病治療薬マンジャロはなぜ発売時に値上げされ、3年後に25％値下げされたのか？ （九条丈二 社会制度・政策研究者）（シェアーズカフェ・オンライン）",
       "source": "yahoo",
-      "published": "2026-09-08T21:33:13Z"
+      "published": "2026-09-08T21:33:13Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20260909-00010000-scafe-000-1-view.jpg?exp=10800"
     },
     {
       "url": "https://agora-web.jp/archives/260908094905.html",
@@ -1044,7 +1063,8 @@
       "url": "https://news.yahoo.co.jp/articles/7a2fd34042896bd45cf31654f96c2add4bd45404",
       "title": "同じ100万円の治療なのに9.3万円か2.5万円か 健保組合の「付加給付」はいつまで続く？ （九条丈二 社会制度・政策研究者）（シェアーズカフェ・オンライン）",
       "source": "yahoo",
-      "published": "2026-09-07T21:30:28Z"
+      "published": "2026-09-07T21:30:28Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20260908-00010000-scafe-000-1-view.jpg?exp=10800"
     },
     {
       "url": "https://agora-web.jp/archives/260907052353.html",
@@ -1057,13 +1077,15 @@
       "url": "https://news.yahoo.co.jp/articles/25655f274602e5b11700910e16dd499a67df68ff",
       "title": "糖尿病治療薬マンジャロはなぜ「通販商品」のように見えるのか？オンライン診療と広告が変えた処方薬の入口 （九条丈二 社会制度・政策研究者）（シェアーズカフェ・オンライン）",
       "source": "yahoo",
-      "published": "2026-09-06T21:30:37Z"
+      "published": "2026-09-06T21:30:37Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20260907-00010000-scafe-000-1-view.jpg?exp=10800"
     },
     {
       "url": "https://news.yahoo.co.jp/articles/70e1fc3601959840a671218f035cae2416b5cfa5",
       "title": "なぜ日本では眼鏡を25分で作れるのか？処方箋なしを支える「すみ分け」（九条丈二 社会制度・政策研究者）（シェアーズカフェ・オンライン）",
       "source": "yahoo",
-      "published": "2026-09-03T21:31:19Z"
+      "published": "2026-09-03T21:31:19Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20260904-00010000-scafe-000-1-view.jpg?exp=10800"
     },
     {
       "url": "https://agora-web.jp/archives/260903072522.html",
@@ -1076,7 +1098,8 @@
       "url": "https://news.yahoo.co.jp/articles/5cd788285f6d20ce8e48dd8d4477b2504419d5f5",
       "title": "「科研費倍増」で日本の研究力は本当に戻るのか？（九条丈二 社会制度・政策研究者）（シェアーズカフェ・オンライン）",
       "source": "yahoo",
-      "published": "2026-09-02T21:30:45Z"
+      "published": "2026-09-02T21:30:45Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20260903-00010002-scafe-000-1-view.jpg?exp=10800"
     },
     {
       "url": "https://agora-web.jp/archives/260827051816.html",
@@ -1096,7 +1119,8 @@
       "url": "https://news.yahoo.co.jp/articles/a96278b62c0efffb37d970a40744607b2f42bc38",
       "title": "手術室に「副操縦士」はいるか？ 京大病院事故が問う「止まる仕組み」（九条丈二 社会制度・政策研究者）（シェアーズカフェ・オンライン）",
       "source": "yahoo",
-      "published": "2026-08-25T21:30:31Z"
+      "published": "2026-08-25T21:30:31Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20260826-00010000-scafe-000-1-view.jpg?exp=10800"
     },
     {
       "url": "https://agora-web.jp/archives/260825083044.html",
@@ -1109,7 +1133,8 @@
       "url": "https://news.yahoo.co.jp/articles/f8e1ade8a69985dfd02d16439debdc18206cbd8a",
       "title": "「玄米で認知症リスク低下」はどこまで本当か？ 大学プレスリリースを読む5つのポイント (九条丈二 社会制度・政策研究者)（シェアーズカフェ・オンライン）",
       "source": "yahoo",
-      "published": "2026-08-24T21:30:13Z"
+      "published": "2026-08-24T21:30:13Z",
+      "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20260825-00010001-scafe-000-1-view.jpg?exp=10800"
     },
     {
       "url": "https://agora-web.jp/archives/260824060109.html",
@@ -1143,25 +1168,29 @@
       "url": "https://agora-web.jp/archives/260817064520.html",
       "title": "マーヴェリックは消えるのか：『トップガン』が問うAI戦闘機の未来",
       "source": "agora",
-      "published": "2026-08-17T15:00:00Z"
+      "published": "2026-08-17T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/08/AI_02_AI_rank_insignia.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260816102137.html",
       "title": "HALではなくR2-D2だった：『スター・ウォーズ』が描いたAIの未来",
       "source": "agora",
-      "published": "2026-08-16T15:00:00Z"
+      "published": "2026-08-16T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/08/70f88c01fd94a9a08ed23b88ba188bac.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260811101729.html",
       "title": "「低所得者は騙されやすい」というレッテルを貼った東大論文プレスリリース",
       "source": "agora",
-      "published": "2026-08-11T15:00:00Z"
+      "published": "2026-08-11T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/08/7153ee0a127a6fd35beaababa22406ae.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260806050157.html",
       "title": "日本の夏は鎮魂の季節：「遺骨混じりの土砂を使うな」と進まない遺骨収集",
       "source": "agora",
-      "published": "2026-08-06T15:00:00Z"
+      "published": "2026-08-06T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/08/fe98f7a471b1f12426c9d19f8c83e114.jpg"
     },
     {
       "url": "https://agora-web.jp/archives/260804080650.html",
