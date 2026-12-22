@@ -1,28 +1,42 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T15:43:16.903269Z",
+  "updatedAt": "2026-12-22T00:46:28.605405Z",
   "sources": {
     "note": {
       "status": "ok",
       "count": 25,
-      "lastSuccess": "2026-12-21T15:43:16.903269Z",
+      "lastSuccess": "2026-12-22T00:46:28.605405Z",
       "url": "https://note.com/g_kujo_ir/rss"
     },
     "agora": {
       "status": "ok",
-      "count": 156,
-      "lastSuccess": "2026-12-21T15:43:16.903269Z",
+      "count": 157,
+      "lastSuccess": "2026-12-22T00:46:28.605405Z",
       "url": "https://agora-web.jp/archives/author/george_kujo/",
       "pages": 5
     },
     "yahoo": {
       "status": "ok",
       "count": 26,
-      "lastSuccess": "2026-12-21T15:43:16.903269Z",
+      "lastSuccess": "2026-12-22T00:46:28.605405Z",
       "url": "https://news.yahoo.co.jp/search?p=%E4%B9%9D%E6%9D%A1%E4%B8%88%E4%BA%8C&ei=utf-8"
     }
   },
   "articles": [
+    {
+      "url": "https://note.com/g_kujo_ir/n/n39998e1205d0",
+      "title": "強制された帝王切開と医療倫理 第3回 なぜ長く続いたのか",
+      "source": "note",
+      "published": "2026-12-21T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/353463152/rectangle_large_type_2_efbda7e8675a91d981294ed978369bf3.jpeg?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "url": "https://agora-web.jp/archives/261221063959.html",
+      "title": "削除しなければ「重い法的義務」は本当か：小西議員とこびナビの事例から学ぶ",
+      "source": "agora",
+      "published": "2026-12-21T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/12/7372bc9f51b3ed89792353f174ef29c6.jpg"
+    },
     {
       "url": "https://note.com/g_kujo_ir/n/n5ee456ea6ae6",
       "title": "強制された帝王切開と医療倫理 第2回 腹を切るほどの絶対リスクだったのか",
