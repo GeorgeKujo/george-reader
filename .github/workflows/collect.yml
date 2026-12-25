@@ -1,7 +1,8 @@
 name: Collect articles
 on:
   schedule:
-    - cron: '17 */6 * * *'
+    # 07:30 JST (22:30 UTC on the preceding day); GitHub may start late.
+    - cron: '30 22 * * *'
   workflow_dispatch:
   push:
     paths: ['scripts/**', 'tests/**', 'app.js', 'index.html', 'sw.js', '.github/workflows/collect.yml']
