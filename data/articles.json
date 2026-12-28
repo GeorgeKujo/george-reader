@@ -1,28 +1,35 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T01:46:51.999689Z",
+  "updatedAt": "2026-12-28T02:17:04.642273Z",
   "sources": {
     "note": {
       "status": "ok",
       "count": 25,
-      "lastSuccess": "2026-12-27T01:46:51.999689Z",
+      "lastSuccess": "2026-12-28T02:17:04.642273Z",
       "url": "https://note.com/g_kujo_ir/rss"
     },
     "agora": {
       "status": "ok",
-      "count": 160,
-      "lastSuccess": "2026-12-27T01:46:51.999689Z",
+      "count": 161,
+      "lastSuccess": "2026-12-28T02:17:04.642273Z",
       "url": "https://agora-web.jp/archives/author/george_kujo/",
       "pages": 5
     },
     "yahoo": {
       "status": "ok",
       "count": 26,
-      "lastSuccess": "2026-12-27T01:46:51.999689Z",
+      "lastSuccess": "2026-12-28T02:17:04.642273Z",
       "url": "https://news.yahoo.co.jp/search?p=%E4%B9%9D%E6%9D%A1%E4%B8%88%E4%BA%8C&ei=utf-8"
     }
   },
   "articles": [
+    {
+      "url": "https://agora-web.jp/archives/261227103439.html",
+      "title": "乗務員調整で欠航するANA ：安全運航と利用者への説明責任",
+      "source": "agora",
+      "published": "2026-12-27T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/12/971a2d20606d23a04678e9b1b29981f3.jpg"
+    },
     {
       "url": "https://note.com/g_kujo_ir/n/n8e30fd70bf54",
       "title": "「コロナ脳」は本当に存在したのか 第11回 ウイルスを防ぐと言いながら、マスクをポイ捨てする人々",
