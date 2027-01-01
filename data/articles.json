@@ -1,28 +1,42 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T02:55:12.386567Z",
+  "updatedAt": "2027-01-01T03:00:20.672375Z",
   "sources": {
     "note": {
       "status": "ok",
       "count": 25,
-      "lastSuccess": "2026-12-31T02:55:12.386567Z",
+      "lastSuccess": "2027-01-01T03:00:20.672375Z",
       "url": "https://note.com/g_kujo_ir/rss"
     },
     "agora": {
       "status": "ok",
-      "count": 164,
-      "lastSuccess": "2026-12-31T02:55:12.386567Z",
+      "count": 165,
+      "lastSuccess": "2027-01-01T03:00:20.672375Z",
       "url": "https://agora-web.jp/archives/author/george_kujo/",
       "pages": 5
     },
     "yahoo": {
       "status": "ok",
       "count": 29,
-      "lastSuccess": "2026-12-31T02:55:12.386567Z",
+      "lastSuccess": "2027-01-01T03:00:20.672375Z",
       "url": "https://news.yahoo.co.jp/search?p=%E4%B9%9D%E6%9D%A1%E4%B8%88%E4%BA%8C&ei=utf-8"
     }
   },
   "articles": [
+    {
+      "url": "https://agora-web.jp/archives/261231100807.html",
+      "title": "論文をAIに読ませるな、読むなら我が社のAIを買え：学術出版社の言い分",
+      "source": "agora",
+      "published": "2026-12-31T15:00:00Z",
+      "image": "https://agora-web.jp/cms/wp-content/uploads/2026/12/b55dd23802552b008ea1b175909cd843.jpg"
+    },
+    {
+      "url": "https://note.com/g_kujo_ir/n/n8e1a4a944fa2",
+      "title": "「査読済み」で終わらない、その先――AIが論文不正を追う時代に足りないもの",
+      "source": "note",
+      "published": "2026-12-31T03:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/358503594/rectangle_large_type_2_37305a84354343d8eacfede4e1516432.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "url": "https://agora-web.jp/archives/261230081015.html",
       "title": "お賽銭は「御縁」で五円：円の誕生と貨幣価値の変遷から考える",
