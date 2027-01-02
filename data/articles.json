@@ -1,28 +1,42 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T03:00:20.672375Z",
+  "updatedAt": "2027-01-02T02:48:55.696717Z",
   "sources": {
     "note": {
       "status": "ok",
       "count": 25,
-      "lastSuccess": "2027-01-01T03:00:20.672375Z",
+      "lastSuccess": "2027-01-02T02:48:55.696717Z",
       "url": "https://note.com/g_kujo_ir/rss"
     },
     "agora": {
       "status": "ok",
       "count": 165,
-      "lastSuccess": "2027-01-01T03:00:20.672375Z",
+      "lastSuccess": "2027-01-02T02:48:55.696717Z",
       "url": "https://agora-web.jp/archives/author/george_kujo/",
       "pages": 5
     },
     "yahoo": {
       "status": "ok",
       "count": 29,
-      "lastSuccess": "2027-01-01T03:00:20.672375Z",
+      "lastSuccess": "2027-01-02T02:48:55.696717Z",
       "url": "https://news.yahoo.co.jp/search?p=%E4%B9%9D%E6%9D%A1%E4%B8%88%E4%BA%8C&ei=utf-8"
     }
   },
   "articles": [
+    {
+      "url": "https://note.com/g_kujo_ir/n/n9764029204a0",
+      "title": "コロナは恐怖の死病という物語：「脳の老化細胞が7倍」は、なぜ査読を通ったのか",
+      "source": "note",
+      "published": "2027-01-01T22:00:00Z",
+      "image": "https://assets.st-note.com/production/uploads/images/358592816/rectangle_large_type_2_73c0eacb85159b8b1188d7c1e3deec77.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "url": "https://note.com/g_kujo_ir/n/n8bf68e65f1fd",
+      "title": "2027年、専門家を神官から証人へ戻せ――AI監査とEBPMの神官化",
+      "source": "note",
+      "published": "2027-01-01T03:30:24Z",
+      "image": "https://assets.st-note.com/production/uploads/images/359680905/rectangle_large_type_2_5e8000c2444a236801d6d39db17a45db.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "url": "https://agora-web.jp/archives/261231100807.html",
       "title": "論文をAIに読ませるな、読むなら我が社のAIを買え：学術出版社の言い分",
